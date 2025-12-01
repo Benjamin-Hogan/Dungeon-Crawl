@@ -1,0 +1,453 @@
+fantasy:
+  keywords:
+    - magic
+    - wizard
+    - knight
+    - dragon
+    - sword
+    - sorcery
+    - enchanted
+    - spell
+    - dungeon
+    - quest
+    - medieval
+    - castle
+    - elf
+    - dwarf
+    - orc
+    - goblin
+    - mage
+    - cleric
+    - paladin
+    - rogue
+    - ranger
+    - barbarian
+    - druid
+    - warlock
+    - necromancer
+    - arcane
+    - divine
+    - mystical
+    - legendary
+    - artifact
+    - prophecy
+    - kingdom
+    - realm
+    - tavern
+    - guild
+    - adventure
+    - hero
+    - villain
+    - dark lord
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: fantasy
+  typical_attributes: [strength, intelligence, wisdom, dexterity, constitution, charisma]
+  common_resources: [health, mana, stamina]
+
+cyberpunk:
+  keywords:
+    - cyber
+    - net
+    - matrix
+    - hack
+    - chrome
+    - augment
+    - corporate
+    - street
+    - neon
+    - digital
+    - virtual
+    - implant
+    - tech
+    - AI
+    - netrunner
+    - samurai
+    - fixer
+    - solo
+    - rockerboy
+    - nomad
+    - corpo
+    - megacorp
+    - datafort
+    - ICE
+    - deck
+    - rig
+    - cyberdeck
+    - neural
+    - synthetic
+    - android
+    - drone
+    - sprawl
+    - night city
+    - dystopian
+    - future
+    - black market
+    - underground
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: cyberpunk
+  typical_attributes: [reflex, intelligence, technical, cool, body, empathy]
+  common_resources: [health, ram, humanity]
+
+noir:
+  keywords:
+    - detective
+    - private eye
+    - gumshoe
+    - mystery
+    - crime
+    - murder
+    - femme fatale
+    - corruption
+    - city
+    - rain
+    - shadows
+    - investigation
+    - case
+    - clue
+    - suspect
+    - alibi
+    - motive
+    - betrayal
+    - jazz
+    - cigarette
+    - whiskey
+    - office
+    - dame
+    - client
+    - cop
+    - mob
+    - gangster
+    - racket
+    - scheme
+    - double cross
+    - hardboiled
+    - cynical
+    - gritty
+    - urban
+    - night
+    - alley
+    - neon
+    - diner
+    - bar
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: noir
+  typical_attributes: [perception, charisma, intelligence, willpower, streetwise]
+  common_resources: [health, resolve, reputation]
+
+western:
+  keywords:
+    - gunslinger
+    - outlaw
+    - sheriff
+    - cowboy
+    - frontier
+    - wild west
+    - saloon
+    - duel
+    - shoot
+    - horse
+    - desert
+    - ranch
+    - cattle
+    - bounty
+    - wanted
+    - lawman
+    - bandit
+    - rustler
+    - prospector
+    - gold
+    - mine
+    - railroad
+    - town
+    - dusty
+    - six-shooter
+    - revolver
+    - rifle
+    - badge
+    - posse
+    - wagon
+    - trail
+    - canyon
+    - mesa
+    - homestead
+    - marshal
+    - deputy
+    - vengeance
+    - honor
+    - code
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: western
+  typical_attributes: [marksmanship, toughness, grit, survival, riding, perception]
+  common_resources: [health, grit, reputation]
+
+horror:
+  keywords:
+    - occult
+    - eldritch
+    - lovecraftian
+    - cosmic
+    - dread
+    - terror
+    - sanity
+    - madness
+    - cult
+    - ritual
+    - tome
+    - ancient
+    - forbidden
+    - investigator
+    - survivor
+    - monster
+    - creature
+    - nightmare
+    - darkness
+    - shadow
+    - haunted
+    - cursed
+    - supernatural
+    - paranormal
+    - entity
+    - dimension
+    - void
+    - abyss
+    - whispers
+    - visions
+    - asylum
+    - mansion
+    - crypt
+    - cemetery
+    - fog
+    - blood
+    - sacrifice
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: horror
+  typical_attributes: [sanity, willpower, perception, knowledge, fortitude]
+  common_resources: [health, sanity, luck]
+
+scifi:
+  keywords:
+    - space
+    - alien
+    - starship
+    - planet
+    - galaxy
+    - laser
+    - plasma
+    - colony
+    - federation
+    - empire
+    - android
+    - robot
+    - AI
+    - future
+    - technology
+    - science
+    - quantum
+    - warp
+    - hyperspace
+    - station
+    - captain
+    - pilot
+    - engineer
+    - scientist
+    - explorer
+    - soldier
+    - marine
+    - officer
+    - crew
+    - mission
+    - discovery
+    - contact
+    - protocol
+    - sector
+    - system
+    - nebula
+    - asteroid
+    - terraform
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: scifi
+  typical_attributes: [intelligence, technical, perception, reflexes, willpower]
+  common_resources: [health, energy, oxygen]
+
+historical:
+  keywords:
+    - historical
+    - period
+    - renaissance
+    - victorian
+    - medieval
+    - ancient
+    - empire
+    - dynasty
+    - noble
+    - peasant
+    - merchant
+    - soldier
+    - scholar
+    - artisan
+    - guild
+    - court
+    - palace
+    - monastery
+    - cathedral
+    - war
+    - politics
+    - intrigue
+    - honor
+    - duty
+    - tradition
+    - custom
+    - ceremony
+    - feast
+    - tournament
+    - council
+    - diplomat
+    - spy
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: historical
+  typical_attributes: [education, charisma, strength, intelligence, perception]
+  common_resources: [health, influence, wealth]
+
+modern:
+  keywords:
+    - modern
+    - contemporary
+    - city
+    - urban
+    - professional
+    - civilian
+    - job
+    - career
+    - office
+    - business
+    - technology
+    - internet
+    - social
+    - media
+    - phone
+    - computer
+    - apartment
+    - car
+    - coffee
+    - realistic
+    - everyday
+    - work
+    - family
+    - friend
+    - relationship
+    - problem
+    - drama
+    - conflict
+    - resolution
+    - growth
+    - change
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: modern
+  typical_attributes: [charisma, intelligence, perception, willpower, fitness]
+  common_resources: [health, stress, money]
+
+supernatural:
+  keywords:
+    - vampire
+    - werewolf
+    - witch
+    - demon
+    - angel
+    - ghost
+    - spirit
+    - supernatural
+    - paranormal
+    - magic
+    - power
+    - curse
+    - blessing
+    - immortal
+    - undead
+    - shapeshifter
+    - psychic
+    - medium
+    - hunter
+    - coven
+    - pack
+    - clan
+    - bloodline
+    - ritual
+    - spell
+    - charm
+    - artifact
+    - relic
+    - prophecy
+    - destiny
+    - balance
+    - darkness
+    - light
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: supernatural
+  typical_attributes: [power, control, willpower, perception, charisma]
+  common_resources: [health, power, essence]
+
+postapocalyptic:
+  keywords:
+    - wasteland
+    - survivor
+    - apocalypse
+    - ruin
+    - scavenger
+    - raider
+    - mutant
+    - radiation
+    - bunker
+    - shelter
+    - faction
+    - settlement
+    - resources
+    - supplies
+    - salvage
+    - trade
+    - barter
+    - survival
+    - dangerous
+    - harsh
+    - brutal
+    - desperate
+    - hope
+    - rebuild
+    - collapse
+    - before times
+    - old world
+    - new world
+    - compound
+  pronouns:
+    neutral: [they, them]
+    masculine: [he, him]
+    feminine: [she, her]
+  name_style: postapoc
+  typical_attributes: [toughness, survival, perception, strength, willpower]
+  common_resources: [health, stamina, supplies]

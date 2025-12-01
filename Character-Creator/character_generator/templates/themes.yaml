@@ -1,0 +1,750 @@
+betrayal:
+  keywords:
+  - betrayal
+  - betrayed
+  - traitor
+  - double-cross
+  - backstab
+  - deceived
+  - trust broken
+  attribute_modifiers:
+    trust:
+    - -30
+    - -10
+    paranoia:
+    - 10
+    - 30
+    perception:
+    - 5
+    - 15
+  personality_modifiers:
+    distrust:
+    - 0.2
+    - 0.4
+    caution:
+    - 0.15
+    - 0.3
+    cynicism:
+    - 0.2
+    - 0.35
+  belief_templates:
+  - Trust must be earned, never given freely
+  - Everyone has an agenda
+  - Loyalty is a myth
+  - People will always disappoint you
+  - The only person you can rely on is yourself
+  desire_templates:
+  - goal: Never be betrayed again
+    type: avoidance
+    priority:
+    - 7
+    - 9
+  - goal: Uncover the truth about the betrayal
+    type: achievement
+    priority:
+    - 6
+    - 8
+  - goal: Make the betrayer pay
+    type: achievement
+    priority:
+    - 5
+    - 8
+  relationship_modifiers:
+    trust:
+    - -20
+    - -5
+    power_dynamic:
+    - -10
+    - 10
+  background_elements:
+  - Was betrayed by someone they trusted completely
+  - Lost everything due to betrayal
+  - Witnessed a devastating betrayal
+  - Carries the scars of broken trust
+  - Has trust issues stemming from past betrayal
+redemption:
+  keywords:
+  - redemption
+  - atone
+  - atonement
+  - regret
+  - forgiveness
+  - second chance
+  - make amends
+  attribute_modifiers:
+    willpower:
+    - 5
+    - 15
+    guilt:
+    - 10
+    - 25
+  personality_modifiers:
+    determination:
+    - 0.15
+    - 0.3
+    guilt:
+    - 0.2
+    - 0.4
+    hope:
+    - 0.1
+    - 0.25
+  belief_templates:
+  - Everyone deserves a second chance
+  - The past can be overcome through action
+  - Redemption is earned, not given
+  - One's mistakes define the path forward
+  - It's never too late to change
+  desire_templates:
+  - goal: Atone for past mistakes
+    type: achievement
+    priority:
+    - 8
+    - 10
+  - goal: Prove they have changed
+    type: achievement
+    priority:
+    - 6
+    - 8
+  - goal: Seek forgiveness
+    type: achievement
+    priority:
+    - 5
+    - 7
+  relationship_modifiers:
+    respect:
+    - -15
+    - 0
+    affection:
+    - -10
+    - 5
+  background_elements:
+  - Made terrible choices that haunt them
+  - Caused harm to innocents
+  - Betrayed someone they cared about
+  - Lost their way but seeks to return
+  - Carries the weight of their sins
+revenge:
+  keywords:
+  - revenge
+  - vengeance
+  - retribution
+  - payback
+  - vendetta
+  - avenge
+  - settle the score
+  attribute_modifiers:
+    willpower:
+    - 10
+    - 20
+    anger:
+    - 15
+    - 30
+  personality_modifiers:
+    determination:
+    - 0.2
+    - 0.4
+    anger:
+    - 0.2
+    - 0.35
+    focus:
+    - 0.15
+    - 0.3
+  belief_templates:
+  - Those who wrong others must face justice
+  - Vengeance is the only path forward
+  - They will pay for what they've done
+  - The scales must be balanced
+  - Revenge is a dish best served cold
+  desire_templates:
+  - goal: Make them pay for what they did
+    type: achievement
+    priority:
+    - 8
+    - 10
+  - goal: Destroy those who wronged them
+    type: achievement
+    priority:
+    - 7
+    - 9
+  - goal: Achieve justice at any cost
+    type: achievement
+    priority:
+    - 6
+    - 8
+  relationship_modifiers:
+    affection:
+    - -20
+    - -5
+    power_dynamic:
+    - -15
+    - 15
+  background_elements:
+  - Suffered a terrible wrong
+  - Lost someone/something precious
+  - Was wronged by a powerful enemy
+  - Swore an oath of vengeance
+  - Has dedicated their life to revenge
+mystery:
+  keywords:
+  - mystery
+  - unknown
+  - enigma
+  - puzzle
+  - riddle
+  - hidden
+  - secret
+  - investigate
+  attribute_modifiers:
+    perception:
+    - 10
+    - 20
+    intelligence:
+    - 5
+    - 15
+  personality_modifiers:
+    curiosity:
+    - 0.2
+    - 0.4
+    observation:
+    - 0.15
+    - 0.3
+    patience:
+    - 0.1
+    - 0.25
+  belief_templates:
+  - The truth is out there, waiting to be found
+  - Every mystery has a solution
+  - Details matter more than the obvious
+  - Nothing happens without a reason
+  - The answers lie in the patterns
+  desire_templates:
+  - goal: Uncover the truth
+    type: achievement
+    priority:
+    - 7
+    - 9
+  - goal: Solve the mystery
+    type: achievement
+    priority:
+    - 6
+    - 8
+  - goal: Understand what really happened
+    type: achievement
+    priority:
+    - 6
+    - 8
+  relationship_modifiers:
+    familiarity:
+    - -10
+    - 5
+  background_elements:
+  - Encountered an unsolved mystery
+  - Has a knack for seeing patterns
+  - Trained in investigation
+  - Cannot let go of unanswered questions
+  - Driven by the need to know
+survival:
+  keywords:
+  - survival
+  - survive
+  - desperate
+  - struggling
+  - endure
+  - persevere
+  - harsh
+  - dangerous
+  attribute_modifiers:
+    fortitude:
+    - 10
+    - 25
+    toughness:
+    - 10
+    - 20
+    willpower:
+    - 5
+    - 15
+  personality_modifiers:
+    pragmatism:
+    - 0.2
+    - 0.4
+    resilience:
+    - 0.2
+    - 0.35
+    ruthlessness:
+    - 0.1
+    - 0.3
+  belief_templates:
+  - Only the strong survive
+  - Survival comes first, always
+  - Do whatever it takes to live
+  - Weakness is death
+  - Trust your instincts
+  desire_templates:
+  - goal: Stay alive at any cost
+    type: maintenance
+    priority:
+    - 9
+    - 10
+  - goal: Protect what's theirs
+    type: maintenance
+    priority:
+    - 6
+    - 8
+  - goal: Find safety
+    type: achievement
+    priority:
+    - 7
+    - 9
+  relationship_modifiers:
+    trust:
+    - -15
+    - 5
+    power_dynamic:
+    - -10
+    - 10
+  background_elements:
+  - Survived against terrible odds
+  - Grew up in harsh conditions
+  - Lost everything and rebuilt
+  - Learned to endure through hardship
+  - Has seen the worst of the world
+power:
+  keywords:
+  - power
+  - ambition
+  - control
+  - domination
+  - authority
+  - influence
+  - rise
+  - conquer
+  attribute_modifiers:
+    charisma:
+    - 5
+    - 15
+    willpower:
+    - 10
+    - 20
+    intelligence:
+    - 5
+    - 15
+  personality_modifiers:
+    ambition:
+    - 0.3
+    - 0.5
+    determination:
+    - 0.2
+    - 0.4
+    ruthlessness:
+    - 0.15
+    - 0.35
+  belief_templates:
+  - Power is the only thing that matters
+  - The strong rule the weak
+  - Control your destiny or others will control it for you
+  - Strength and cunning bring success
+  - Never show weakness
+  desire_templates:
+  - goal: Gain more power
+    type: achievement
+    priority:
+    - 8
+    - 10
+  - goal: Control their own fate
+    type: achievement
+    priority:
+    - 7
+    - 9
+  - goal: Rise above their station
+    type: achievement
+    priority:
+    - 6
+    - 8
+  relationship_modifiers:
+    power_dynamic:
+    - 10
+    - 25
+    respect:
+    - -10
+    - 15
+  background_elements:
+  - Grew up powerless
+  - Seized control through cunning
+  - Learned that power is everything
+  - Fought their way to the top
+  - Will never be weak again
+corruption:
+  keywords:
+  - corrupt
+  - corrupted
+  - fallen
+  - tainted
+  - compromised
+  - dark
+  - twisted
+  attribute_modifiers:
+    morality:
+    - -20
+    - -5
+    willpower:
+    - -10
+    - 5
+  personality_modifiers:
+    ruthlessness:
+    - 0.2
+    - 0.4
+    pragmatism:
+    - 0.2
+    - 0.35
+    cynicism:
+    - 0.2
+    - 0.4
+  belief_templates:
+  - Morality is for the weak
+  - Everyone has a price
+  - The ends justify the means
+  - Purity is an illusion
+  - We're all compromised in the end
+  desire_templates:
+  - goal: Get what they want, no matter the cost
+    type: achievement
+    priority:
+    - 7
+    - 9
+  - goal: Maintain their position
+    type: maintenance
+    priority:
+    - 6
+    - 8
+  - goal: Hide their true nature
+    type: avoidance
+    priority:
+    - 5
+    - 7
+  relationship_modifiers:
+    trust:
+    - -20
+    - -5
+    affection:
+    - -15
+    - 0
+  background_elements:
+  - Made morally compromising choices
+  - Was corrupted by power/wealth
+  - Lost their way gradually
+  - Justified their actions over time
+  - Can't go back to who they were
+loyalty:
+  keywords:
+  - loyal
+  - loyalty
+  - devoted
+  - faithful
+  - allegiance
+  - duty
+  - honor
+  - service
+  attribute_modifiers:
+    honor:
+    - 15
+    - 30
+    willpower:
+    - 5
+    - 15
+  personality_modifiers:
+    loyalty:
+    - 0.3
+    - 0.5
+    honor:
+    - 0.2
+    - 0.4
+    dedication:
+    - 0.2
+    - 0.4
+  belief_templates:
+  - Loyalty is everything
+  - Stand by those you serve
+  - Honor your oaths above all
+  - Trust is sacred
+  - Duty before self
+  desire_templates:
+  - goal: Serve loyally
+    type: maintenance
+    priority:
+    - 8
+    - 10
+  - goal: Protect those they serve
+    type: maintenance
+    priority:
+    - 7
+    - 9
+  - goal: Fulfill their duty
+    type: achievement
+    priority:
+    - 6
+    - 8
+  relationship_modifiers:
+    trust:
+    - 15
+    - 30
+    affection:
+    - 10
+    - 25
+    respect:
+    - 10
+    - 20
+  background_elements:
+  - Swore an oath of loyalty
+  - Raised to value honor and duty
+  - Has never broken their word
+  - Found purpose in service
+  - Would die for those they serve
+isolation:
+  keywords:
+  - alone
+  - isolated
+  - solitary
+  - lone
+  - lonely
+  - abandoned
+  - outcast
+  - exile
+  attribute_modifiers:
+    social_skills:
+    - -15
+    - -5
+    self_reliance:
+    - 10
+    - 25
+  personality_modifiers:
+    independence:
+    - 0.3
+    - 0.5
+    distrust:
+    - 0.2
+    - 0.4
+    introspection:
+    - 0.2
+    - 0.35
+  belief_templates:
+  - You can only rely on yourself
+  - Others will only let you down
+  - Solitude is safer than company
+  - I work better alone
+  - Connection leads to pain
+  desire_templates:
+  - goal: Maintain independence
+    type: maintenance
+    priority:
+    - 7
+    - 9
+  - goal: Avoid emotional entanglements
+    type: avoidance
+    priority:
+    - 6
+    - 8
+  - goal: Prove self-sufficiency
+    type: achievement
+    priority:
+    - 5
+    - 7
+  relationship_modifiers:
+    familiarity:
+    - -20
+    - -5
+    trust:
+    - -15
+    - 0
+    affection:
+    - -15
+    - -5
+  background_elements:
+  - Was abandoned or exiled
+  - Chose solitude over society
+  - Lost everyone close to them
+  - Never fit in anywhere
+  - Learned to survive alone
+madness:
+  keywords:
+  - mad
+  - insane
+  - madness
+  - crazy
+  - unhinged
+  - unstable
+  - deranged
+  attribute_modifiers:
+    sanity:
+    - -30
+    - -10
+    perception:
+    - -10
+    - 15
+  personality_modifiers:
+    instability:
+    - 0.3
+    - 0.6
+    unpredictability:
+    - 0.3
+    - 0.5
+    obsession:
+    - 0.2
+    - 0.5
+  belief_templates:
+  - Reality is not what it seems
+  - The voices/visions speak truth
+  - Only the mad see clearly
+  - There are patterns in the chaos
+  - They all think I'm crazy but I know
+  desire_templates:
+  - goal: Follow the visions/voices
+    type: achievement
+    priority:
+    - 7
+    - 9
+  - goal: Make others understand
+    type: achievement
+    priority:
+    - 5
+    - 7
+  - goal: Complete the obsession
+    type: achievement
+    priority:
+    - 8
+    - 10
+  relationship_modifiers:
+    familiarity:
+    - -15
+    - 10
+    trust:
+    - -20
+    - 0
+  background_elements:
+  - Witnessed something that broke their mind
+  - Descended into madness gradually
+  - Was driven mad by obsession
+  - Touched by eldritch forces
+  - Lost their grip on reality
+justice:
+  keywords:
+  - justice
+  - righteous
+  - law
+  - order
+  - fair
+  - balance
+  - judge
+  attribute_modifiers:
+    honor:
+    - 10
+    - 25
+    willpower:
+    - 5
+    - 15
+    perception:
+    - 5
+    - 15
+  personality_modifiers:
+    fairness:
+    - 0.3
+    - 0.5
+    determination:
+    - 0.2
+    - 0.4
+    righteousness:
+    - 0.2
+    - 0.4
+  belief_templates:
+  - Justice must be served
+  - The guilty must pay
+  - Law and order protect society
+  - Right and wrong are clear
+  - Everyone deserves fair treatment
+  desire_templates:
+  - goal: Bring criminals to justice
+    type: achievement
+    priority:
+    - 8
+    - 10
+  - goal: Uphold the law
+    type: maintenance
+    priority:
+    - 7
+    - 9
+  - goal: Protect the innocent
+    type: maintenance
+    priority:
+    - 6
+    - 8
+  relationship_modifiers:
+    respect:
+    - 10
+    - 20
+    trust:
+    - 5
+    - 15
+  background_elements:
+  - Dedicated their life to justice
+  - Witnessed injustice and swore to fight it
+  - Trained in law enforcement
+  - Believes deeply in right and wrong
+  - Cannot stand by when wrongs occur
+greed:
+  keywords:
+  - greed
+  - greedy
+  - wealth
+  - treasure
+  - fortune
+  - gold
+  - riches
+  - profit
+  attribute_modifiers:
+    perception:
+    - 5
+    - 15
+  personality_modifiers:
+    greed:
+    - 0.3
+    - 0.6
+    selfishness:
+    - 0.2
+    - 0.5
+    opportunism:
+    - 0.2
+    - 0.4
+  belief_templates:
+  - Wealth is the measure of success
+  - Money solves all problems
+  - You can never have enough
+  - Take what you can get
+  - Everyone wants more
+  desire_templates:
+  - goal: Acquire wealth
+    type: achievement
+    priority:
+    - 8
+    - 10
+  - goal: Protect their riches
+    type: maintenance
+    priority:
+    - 7
+    - 9
+  - goal: Find the next score
+    type: achievement
+    priority:
+    - 6
+    - 8
+  relationship_modifiers:
+    trust:
+    - -15
+    - 0
+    affection:
+    - -10
+    - 0
+  background_elements:
+  - Grew up poor
+  - Obsessed with wealth
+  - Would do anything for money
+  - Measures everything in profit
+  - Can't resist a good score

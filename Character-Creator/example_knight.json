@@ -1,0 +1,418 @@
+{
+  "character_id": "char_cb410b892694",
+  "version": "1.0",
+  "identity": {
+    "name": "Quinn Wolfsbane",
+    "pronouns": [
+      "they",
+      "them"
+    ],
+    "archetype": "knight",
+    "essence": "A fallen knight bound by vengeance"
+  },
+  "qualities": {
+    "core_attributes": {
+      "strength": {
+        "value": 75,
+        "min": 0,
+        "max": 100,
+        "category": "physical"
+      },
+      "constitution": {
+        "value": 79,
+        "min": 0,
+        "max": 100,
+        "category": "physical"
+      },
+      "charisma": {
+        "value": 57,
+        "min": 0,
+        "max": 100,
+        "category": "social"
+      },
+      "intelligence": {
+        "value": 46,
+        "min": 0,
+        "max": 100,
+        "category": "mental"
+      },
+      "wisdom": {
+        "value": 49,
+        "min": 0,
+        "max": 100,
+        "category": "mental"
+      },
+      "dexterity": {
+        "value": 46,
+        "min": 0,
+        "max": 100,
+        "category": "physical"
+      }
+    },
+    "skills": {
+      "combat": {
+        "value": 89,
+        "experience": 76,
+        "specialty": "axes"
+      },
+      "leadership": {
+        "value": 72,
+        "experience": 66,
+        "specialty": null
+      },
+      "tactics": {
+        "value": 49,
+        "experience": 54,
+        "specialty": null
+      },
+      "riding": {
+        "value": 68,
+        "experience": 90,
+        "specialty": null
+      }
+    },
+    "resources": {
+      "health": {
+        "current": 97,
+        "maximum": 97,
+        "regeneration_rate": 1
+      },
+      "mana": {
+        "current": 88,
+        "maximum": 88,
+        "regeneration_rate": 3
+      },
+      "stamina": {
+        "current": 108,
+        "maximum": 108,
+        "regeneration_rate": 5
+      }
+    },
+    "states": {
+      "corrupted": {
+        "active": true,
+        "intensity": 38,
+        "duration": -1,
+        "tags": [
+          "spiritual",
+          "condition"
+        ]
+      }
+    }
+  },
+  "psychology": {
+    "beliefs": [
+      {
+        "statement": "One's mistakes define the path forward",
+        "certainty": 0.8763858079246689,
+        "domain": "redemption",
+        "source": "life experience"
+      },
+      {
+        "statement": "Redemption is earned, not given",
+        "certainty": 0.6474181348934158,
+        "domain": "redemption",
+        "source": "life experience"
+      },
+      {
+        "statement": "The ends justify the means",
+        "certainty": 0.8541801188373842,
+        "domain": "corruption",
+        "source": "life experience"
+      },
+      {
+        "statement": "I can make a difference",
+        "certainty": 0.7248693761482343,
+        "domain": "self",
+        "source": "personal conviction"
+      }
+    ],
+    "desires": [
+      {
+        "goal": "Overcome the challenge ahead",
+        "priority": 9,
+        "type": "achievement",
+        "conditions": {
+          "success": [
+            "challenge is overcome"
+          ],
+          "failure": [
+            "give up",
+            "defeated"
+          ]
+        }
+      },
+      {
+        "goal": "Atone for past mistakes",
+        "priority": 8,
+        "type": "achievement",
+        "conditions": {
+          "success": [
+            "atone for past mistakes is achieved",
+            "objective complete"
+          ],
+          "failure": [
+            "give up on goal",
+            "prevented by circumstances",
+            "goal becomes impossible"
+          ]
+        }
+      },
+      {
+        "goal": "Get what they want, no matter the cost",
+        "priority": 7,
+        "type": "achievement",
+        "conditions": {
+          "success": [
+            "get what they want, no matter the cost is achieved",
+            "objective complete"
+          ],
+          "failure": [
+            "give up on goal",
+            "prevented by circumstances",
+            "goal becomes impossible"
+          ]
+        }
+      },
+      {
+        "goal": "Prove they have changed",
+        "priority": 6,
+        "type": "achievement",
+        "conditions": {
+          "success": [
+            "prove they have changed is achieved",
+            "objective complete"
+          ],
+          "failure": [
+            "give up on goal",
+            "prevented by circumstances",
+            "goal becomes impossible"
+          ]
+        }
+      }
+    ],
+    "intentions": [],
+    "personality_traits": {
+      "honor": {
+        "value": 0.620343190480648,
+        "manifestations": [
+          "keeps promises",
+          "values reputation",
+          "follows code"
+        ]
+      },
+      "courage": {
+        "value": 0.8783213988251064,
+        "manifestations": [
+          "faces danger",
+          "protects others",
+          "stands firm"
+        ]
+      },
+      "discipline": {
+        "value": 0.875005095007936,
+        "manifestations": [
+          "exhibits discipline"
+        ]
+      },
+      "determination": {
+        "value": 0.22869339548853423,
+        "manifestations": [
+          "persists despite obstacles",
+          "focused on goals",
+          "resilient"
+        ]
+      },
+      "guilt": {
+        "value": 0.22617854759682565,
+        "manifestations": [
+          "exhibits guilt"
+        ]
+      },
+      "hope": {
+        "value": 0.24949469776765953,
+        "manifestations": [
+          "exhibits hope"
+        ]
+      },
+      "ruthlessness": {
+        "value": 0.23962501616733928,
+        "manifestations": [
+          "does what's necessary",
+          "no mercy",
+          "pragmatic"
+        ]
+      },
+      "pragmatism": {
+        "value": 0.2698814649744546,
+        "manifestations": [
+          "exhibits pragmatism"
+        ]
+      },
+      "cynicism": {
+        "value": 0.2166957876934091,
+        "manifestations": [
+          "distrusts motives",
+          "expects worst",
+          "sarcastic"
+        ]
+      }
+    },
+    "emotional_state": {
+      "current_emotion": "guilty",
+      "intensity": 0.5576082180628228,
+      "triggers": [
+        "past mistake",
+        "harm caused",
+        "responsibility"
+      ],
+      "baseline_mood": -0.2825620800567772
+    }
+  },
+  "social": {
+    "relationships": {
+      "char_2542": {
+        "type": "family",
+        "qualities": {
+          "affection": 58,
+          "trust": 47,
+          "respect": 48,
+          "familiarity": 93,
+          "power_dynamic": -2
+        },
+        "history": [
+          "Shared family history"
+        ],
+        "active_context": "Family matters"
+      },
+      "char_6981": {
+        "type": "complex",
+        "qualities": {
+          "affection": 15,
+          "trust": -16,
+          "respect": 35,
+          "familiarity": 52,
+          "power_dynamic": -3
+        },
+        "history": [
+          "Mixed feelings",
+          "Complicated circumstances"
+        ],
+        "active_context": "Uncertain status"
+      },
+      "char_1294": {
+        "type": "enemy",
+        "qualities": {
+          "affection": -64,
+          "trust": -75,
+          "respect": 23,
+          "familiarity": 56,
+          "power_dynamic": 8
+        },
+        "history": [
+          "Opposing sides",
+          "Past betrayal or wrong"
+        ],
+        "active_context": "Avoiding confrontation"
+      }
+    },
+    "reputation": {
+      "The Underground": {
+        "standing": 49,
+        "known_for": [
+          "combat prowess",
+          "troubled past"
+        ],
+        "titles": [
+          "Associate"
+        ]
+      },
+      "The Order": {
+        "standing": 24,
+        "known_for": [
+          "combat prowess",
+          "troubled past"
+        ],
+        "titles": []
+      }
+    },
+    "social_roles": [
+      "hero",
+      "guild member"
+    ]
+  },
+  "history": {
+    "background_summary": "Quinn Wolfsbane is a legendary knight. marked by redemption. with a reputation that precedes them. They stand at a crossroads, ready to face what comes.",
+    "key_events": [
+      {
+        "event": "Caused harm to innocents",
+        "when": "in their formative years",
+        "impact": "Filled them with guilt and determination to change",
+        "related_characters": [],
+        "related_qualities": {
+          "guilt": "increased",
+          "determination": "increased"
+        }
+      },
+      {
+        "event": "Made morally compromising choices",
+        "when": "not long ago",
+        "impact": "Compromised their morals",
+        "related_characters": [],
+        "related_qualities": {}
+      },
+      {
+        "event": "The event that made them who they are today",
+        "when": "in the past",
+        "impact": "Defined their path forward",
+        "related_characters": [],
+        "related_qualities": {}
+      }
+    ],
+    "secrets": [
+      {
+        "secret": "Was once everything they now stand against",
+        "knows": [],
+        "discovery_conditions": "When confronted with their past"
+      },
+      {
+        "secret": "Guilty of crimes they've hidden",
+        "knows": [],
+        "discovery_conditions": "If their actions are investigated"
+      }
+    ],
+    "narrative_hooks": [
+      "Seeking to atone for past sins",
+      "Struggles with being rigid thinking",
+      "Destined to face a great challenge"
+    ]
+  },
+  "context_injection": {
+    "lorebook_entry": "Quinn Wolfsbane is A fallen knight bound by vengeance. Key traits: courage, discipline, honor. Primary goal: Overcome the challenge ahead. Secret: Was once everything they now stand against. Quinn Wolfsbane is a legendary knight. marked by redemption. with a reputation that precedes them. They stand at a crossroads, ready to face what comes.",
+    "activation_keywords": [
+      "quinn wolfsbane",
+      "knight",
+      "fantasy",
+      "noir"
+    ],
+    "importance_weight": 5,
+    "injection_position": 0,
+    "token_budget": 150,
+    "cascade_dependencies": []
+  },
+  "generation_metadata": {
+    "genre_tags": [
+      "fantasy",
+      "noir"
+    ],
+    "theme_tags": [
+      "redemption",
+      "corruption"
+    ],
+    "narrative_role": "protagonist",
+    "complexity_level": 8,
+    "generation_constraints": {
+      "prompt": "Generate a disgraced knight seeking redemption in a dark fantasy setting"
+    }
+  }
+}

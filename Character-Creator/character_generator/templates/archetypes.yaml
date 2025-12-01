@@ -1,0 +1,1751 @@
+fantasy:
+  knight:
+    essence_template: A {adjective} knight bound by {motivation}
+    adjective_options:
+    - noble
+    - fallen
+    - wandering
+    - legendary
+    - oath-sworn
+    motivation_options:
+    - honor
+    - duty
+    - vengeance
+    - redemption
+    - a sacred quest
+    attributes:
+      strength:
+      - 60
+      - 90
+      constitution:
+      - 60
+      - 85
+      charisma:
+      - 40
+      - 70
+      intelligence:
+      - 30
+      - 60
+      wisdom:
+      - 40
+      - 65
+      dexterity:
+      - 35
+      - 60
+    skills:
+      combat:
+      - 70
+      - 95
+      leadership:
+      - 50
+      - 80
+      tactics:
+      - 45
+      - 75
+      riding:
+      - 60
+      - 85
+    personality_defaults:
+      honor:
+      - 0.6
+      - 0.9
+      courage:
+      - 0.7
+      - 0.95
+      discipline:
+      - 0.6
+      - 0.9
+    typical_flaws:
+    - rigid thinking
+    - stubborn pride
+    - haunted past
+  wizard:
+    essence_template: A {adjective} wizard seeking {motivation}
+    adjective_options:
+    - ancient
+    - ambitious
+    - reclusive
+    - eccentric
+    - wise
+    motivation_options:
+    - forbidden knowledge
+    - ultimate power
+    - understanding
+    - secrets
+    - mastery
+    attributes:
+      intelligence:
+      - 70
+      - 95
+      wisdom:
+      - 60
+      - 85
+      charisma:
+      - 35
+      - 60
+      strength:
+      - 20
+      - 40
+      constitution:
+      - 25
+      - 50
+      dexterity:
+      - 30
+      - 55
+    skills:
+      arcane_knowledge:
+      - 75
+      - 95
+      spellcraft:
+      - 70
+      - 90
+      research:
+      - 65
+      - 90
+      alchemy:
+      - 50
+      - 80
+    personality_defaults:
+      curiosity:
+      - 0.7
+      - 0.95
+      patience:
+      - 0.5
+      - 0.8
+      caution:
+      - 0.4
+      - 0.7
+    typical_flaws:
+    - obsessive
+    - socially awkward
+    - arrogant
+  rogue:
+    essence_template: A {adjective} rogue driven by {motivation}
+    adjective_options:
+    - cunning
+    - charming
+    - ruthless
+    - independent
+    - mysterious
+    motivation_options:
+    - wealth
+    - freedom
+    - revenge
+    - thrill
+    - survival
+    attributes:
+      dexterity:
+      - 70
+      - 95
+      intelligence:
+      - 55
+      - 80
+      charisma:
+      - 50
+      - 75
+      wisdom:
+      - 45
+      - 70
+      strength:
+      - 40
+      - 65
+      constitution:
+      - 40
+      - 65
+    skills:
+      stealth:
+      - 75
+      - 95
+      lockpicking:
+      - 65
+      - 90
+      deception:
+      - 60
+      - 85
+      acrobatics:
+      - 65
+      - 88
+    personality_defaults:
+      cunning:
+      - 0.7
+      - 0.9
+      self_reliance:
+      - 0.6
+      - 0.9
+      distrust:
+      - 0.5
+      - 0.8
+    typical_flaws:
+    - greedy
+    - untrustworthy
+    - reckless
+  cleric:
+    essence_template: A {adjective} cleric devoted to {motivation}
+    adjective_options:
+    - faithful
+    - zealous
+    - compassionate
+    - warrior
+    - wandering
+    motivation_options:
+    - divine will
+    - healing the sick
+    - smiting evil
+    - spreading faith
+    - atonement
+    attributes:
+      wisdom:
+      - 70
+      - 90
+      charisma:
+      - 55
+      - 80
+      constitution:
+      - 50
+      - 75
+      strength:
+      - 45
+      - 70
+      intelligence:
+      - 45
+      - 70
+      dexterity:
+      - 35
+      - 60
+    skills:
+      divine_magic:
+      - 70
+      - 90
+      healing:
+      - 75
+      - 95
+      religion:
+      - 70
+      - 90
+      persuasion:
+      - 50
+      - 75
+    personality_defaults:
+      faith:
+      - 0.8
+      - 0.95
+      compassion:
+      - 0.6
+      - 0.9
+      conviction:
+      - 0.7
+      - 0.9
+    typical_flaws:
+    - dogmatic
+    - self-righteous
+    - naive
+  ranger:
+    essence_template: A {adjective} ranger protecting {motivation}
+    adjective_options:
+    - lone
+    - skilled
+    - wild
+    - noble
+    - grim
+    motivation_options:
+    - the wilderness
+    - the innocent
+    - ancient ways
+    - their homeland
+    - balance
+    attributes:
+      dexterity:
+      - 65
+      - 85
+      wisdom:
+      - 60
+      - 85
+      strength:
+      - 55
+      - 75
+      constitution:
+      - 55
+      - 80
+      intelligence:
+      - 45
+      - 65
+      charisma:
+      - 35
+      - 60
+    skills:
+      archery:
+      - 70
+      - 90
+      tracking:
+      - 75
+      - 95
+      survival:
+      - 75
+      - 95
+      animal_handling:
+      - 60
+      - 85
+    personality_defaults:
+      independence:
+      - 0.7
+      - 0.9
+      patience:
+      - 0.6
+      - 0.85
+      connection_to_nature:
+      - 0.7
+      - 0.95
+    typical_flaws:
+    - solitary
+    - distrustful of civilization
+    - haunted
+  barbarian:
+    essence_template: A {adjective} barbarian seeking {motivation}
+    adjective_options:
+    - fierce
+    - proud
+    - untamed
+    - tribal
+    - vengeful
+    motivation_options:
+    - glory in battle
+    - freedom
+    - revenge
+    - to prove themselves
+    - their tribe's honor
+    attributes:
+      strength:
+      - 75
+      - 95
+      constitution:
+      - 70
+      - 90
+      dexterity:
+      - 50
+      - 70
+      wisdom:
+      - 40
+      - 65
+      charisma:
+      - 40
+      - 65
+      intelligence:
+      - 25
+      - 50
+    skills:
+      melee_combat:
+      - 80
+      - 95
+      intimidation:
+      - 65
+      - 85
+      survival:
+      - 60
+      - 85
+      athletics:
+      - 75
+      - 90
+    personality_defaults:
+      aggression:
+      - 0.7
+      - 0.9
+      courage:
+      - 0.8
+      - 0.95
+      impulsiveness:
+      - 0.6
+      - 0.85
+    typical_flaws:
+    - hot-tempered
+    - reckless
+    - superstitious
+cyberpunk:
+  netrunner:
+    essence_template: A {adjective} netrunner chasing {motivation}
+    adjective_options:
+    - elite
+    - rogue
+    - corporate
+    - underground
+    - legendary
+    motivation_options:
+    - data
+    - freedom
+    - revenge
+    - glory
+    - the truth
+    attributes:
+      intelligence:
+      - 75
+      - 95
+      technical:
+      - 80
+      - 95
+      reflex:
+      - 55
+      - 75
+      cool:
+      - 60
+      - 80
+      body:
+      - 25
+      - 45
+      empathy:
+      - 35
+      - 60
+    skills:
+      hacking:
+      - 80
+      - 95
+      programming:
+      - 75
+      - 90
+      cyberdeck_operation:
+      - 80
+      - 95
+      electronics:
+      - 65
+      - 85
+    personality_defaults:
+      curiosity:
+      - 0.7
+      - 0.9
+      paranoia:
+      - 0.6
+      - 0.85
+      independence:
+      - 0.6
+      - 0.9
+    typical_flaws:
+    - addicted to the net
+    - socially isolated
+    - overconfident
+  street_samurai:
+    essence_template: A {adjective} street samurai living by {motivation}
+    adjective_options:
+    - lethal
+    - honorable
+    - chrome
+    - cybered
+    - veteran
+    motivation_options:
+    - their code
+    - the mission
+    - survival
+    - honor
+    - credits
+    attributes:
+      reflex:
+      - 80
+      - 95
+      body:
+      - 65
+      - 85
+      cool:
+      - 60
+      - 80
+      technical:
+      - 40
+      - 60
+      intelligence:
+      - 45
+      - 65
+      empathy:
+      - 30
+      - 55
+    skills:
+      combat:
+      - 85
+      - 95
+      weapons:
+      - 80
+      - 95
+      athletics:
+      - 70
+      - 85
+      tactics:
+      - 60
+      - 80
+    personality_defaults:
+      discipline:
+      - 0.7
+      - 0.9
+      loyalty:
+      - 0.5
+      - 0.8
+      aggression:
+      - 0.6
+      - 0.85
+    typical_flaws:
+    - detached from humanity
+    - violent
+    - rigid code
+  fixer:
+    essence_template: A {adjective} fixer always seeking {motivation}
+    adjective_options:
+    - connected
+    - smooth
+    - dangerous
+    - influential
+    - calculating
+    motivation_options:
+    - the next deal
+    - power
+    - connections
+    - profit
+    - information
+    attributes:
+      cool:
+      - 75
+      - 90
+      empathy:
+      - 60
+      - 80
+      intelligence:
+      - 65
+      - 85
+      reflex:
+      - 45
+      - 65
+      technical:
+      - 40
+      - 60
+      body:
+      - 35
+      - 55
+    skills:
+      negotiation:
+      - 80
+      - 95
+      streetwise:
+      - 75
+      - 90
+      networking:
+      - 80
+      - 95
+      persuasion:
+      - 70
+      - 90
+    personality_defaults:
+      charisma:
+      - 0.7
+      - 0.9
+      manipulation:
+      - 0.6
+      - 0.85
+      pragmatism:
+      - 0.7
+      - 0.9
+    typical_flaws:
+    - untrustworthy
+    - self-serving
+    - web of lies
+  corporate_agent:
+    essence_template: A {adjective} corporate agent serving {motivation}
+    adjective_options:
+    - ruthless
+    - ambitious
+    - polished
+    - calculating
+    - elite
+    motivation_options:
+    - the corporation
+    - their career
+    - profit
+    - power
+    - survival
+    attributes:
+      intelligence:
+      - 70
+      - 85
+      cool:
+      - 70
+      - 90
+      empathy:
+      - 45
+      - 65
+      reflex:
+      - 50
+      - 70
+      technical:
+      - 55
+      - 75
+      body:
+      - 40
+      - 60
+    skills:
+      corporate_knowledge:
+      - 75
+      - 90
+      persuasion:
+      - 70
+      - 85
+      deception:
+      - 65
+      - 85
+      analysis:
+      - 70
+      - 88
+    personality_defaults:
+      ambition:
+      - 0.7
+      - 0.95
+      calculation:
+      - 0.7
+      - 0.9
+      ruthlessness:
+      - 0.5
+      - 0.8
+    typical_flaws:
+    - morally compromised
+    - paranoid
+    - isolated
+  techie:
+    essence_template: A {adjective} techie obsessed with {motivation}
+    adjective_options:
+    - brilliant
+    - eccentric
+    - underground
+    - innovative
+    - specialized
+    motivation_options:
+    - technology
+    - innovation
+    - building
+    - fixing
+    - creation
+    attributes:
+      technical:
+      - 85
+      - 95
+      intelligence:
+      - 70
+      - 90
+      cool:
+      - 45
+      - 65
+      reflex:
+      - 40
+      - 60
+      body:
+      - 30
+      - 50
+      empathy:
+      - 35
+      - 60
+    skills:
+      engineering:
+      - 85
+      - 95
+      electronics:
+      - 80
+      - 95
+      mechanics:
+      - 75
+      - 90
+      jury_rigging:
+      - 70
+      - 90
+    personality_defaults:
+      creativity:
+      - 0.7
+      - 0.9
+      focus:
+      - 0.7
+      - 0.9
+      practicality:
+      - 0.6
+      - 0.85
+    typical_flaws:
+    - obsessive
+    - socially awkward
+    - perfectionist
+  media:
+    essence_template: A {adjective} media professional exposing {motivation}
+    adjective_options:
+    - fearless
+    - investigative
+    - charismatic
+    - controversial
+    - underground
+    motivation_options:
+    - the truth
+    - corruption
+    - stories
+    - fame
+    - justice
+    attributes:
+      cool:
+      - 65
+      - 85
+      empathy:
+      - 60
+      - 80
+      intelligence:
+      - 65
+      - 80
+      reflex:
+      - 50
+      - 65
+      technical:
+      - 50
+      - 70
+      body:
+      - 35
+      - 55
+    skills:
+      investigation:
+      - 75
+      - 90
+      persuasion:
+      - 70
+      - 85
+      credibility:
+      - 65
+      - 85
+      perception:
+      - 70
+      - 85
+    personality_defaults:
+      curiosity:
+      - 0.8
+      - 0.95
+      courage:
+      - 0.6
+      - 0.85
+      idealism:
+      - 0.5
+      - 0.8
+    typical_flaws:
+    - idealistic
+    - nosy
+    - targets on back
+noir:
+  detective:
+    essence_template: A {adjective} detective chasing {motivation}
+    adjective_options:
+    - hardboiled
+    - cynical
+    - dogged
+    - world-weary
+    - sharp
+    motivation_options:
+    - the truth
+    - justice
+    - redemption
+    - the case
+    - answers
+    attributes:
+      perception:
+      - 75
+      - 95
+      intelligence:
+      - 70
+      - 85
+      willpower:
+      - 65
+      - 85
+      charisma:
+      - 50
+      - 70
+      streetwise:
+      - 70
+      - 90
+    skills:
+      investigation:
+      - 80
+      - 95
+      deduction:
+      - 75
+      - 90
+      interrogation:
+      - 70
+      - 85
+      streetwise:
+      - 70
+      - 88
+    personality_defaults:
+      cynicism:
+      - 0.6
+      - 0.9
+      persistence:
+      - 0.7
+      - 0.95
+      observation:
+      - 0.7
+      - 0.9
+    typical_flaws:
+    - alcoholic
+    - haunted by failure
+    - lone wolf
+  femme_fatale:
+    essence_template: A {adjective} woman using {motivation}
+    adjective_options:
+    - dangerous
+    - alluring
+    - mysterious
+    - calculating
+    - deadly
+    motivation_options:
+    - charm
+    - deception
+    - seduction
+    - manipulation
+    - whatever works
+    attributes:
+      charisma:
+      - 80
+      - 95
+      intelligence:
+      - 70
+      - 85
+      perception:
+      - 65
+      - 80
+      willpower:
+      - 60
+      - 80
+      streetwise:
+      - 60
+      - 80
+    skills:
+      seduction:
+      - 80
+      - 95
+      deception:
+      - 75
+      - 90
+      manipulation:
+      - 75
+      - 90
+      persuasion:
+      - 70
+      - 85
+    personality_defaults:
+      charm:
+      - 0.8
+      - 0.95
+      calculation:
+      - 0.7
+      - 0.9
+      ruthlessness:
+      - 0.5
+      - 0.8
+    typical_flaws:
+    - untrusting
+    - self-serving
+    - dark past
+  corrupt_cop:
+    essence_template: A {adjective} cop on the take for {motivation}
+    adjective_options:
+    - dirty
+    - conflicted
+    - brutal
+    - desperate
+    - cynical
+    motivation_options:
+    - money
+    - survival
+    - power
+    - the mob
+    - themselves
+    attributes:
+      streetwise:
+      - 75
+      - 90
+      willpower:
+      - 50
+      - 70
+      perception:
+      - 65
+      - 80
+      charisma:
+      - 55
+      - 75
+      intelligence:
+      - 55
+      - 75
+    skills:
+      intimidation:
+      - 75
+      - 90
+      combat:
+      - 70
+      - 85
+      investigation:
+      - 60
+      - 80
+      deception:
+      - 65
+      - 85
+    personality_defaults:
+      corruption:
+      - 0.6
+      - 0.9
+      pragmatism:
+      - 0.7
+      - 0.9
+      cynicism:
+      - 0.7
+      - 0.95
+    typical_flaws:
+    - compromised
+    - paranoid
+    - violent
+  crime_boss:
+    essence_template: A {adjective} crime boss ruling {motivation}
+    adjective_options:
+    - ruthless
+    - calculating
+    - old-school
+    - rising
+    - feared
+    motivation_options:
+    - the underworld
+    - through fear
+    - with cunning
+    - their empire
+    - the city
+    attributes:
+      charisma:
+      - 70
+      - 90
+      intelligence:
+      - 70
+      - 85
+      willpower:
+      - 75
+      - 90
+      streetwise:
+      - 80
+      - 95
+      perception:
+      - 65
+      - 85
+    skills:
+      leadership:
+      - 80
+      - 95
+      intimidation:
+      - 75
+      - 90
+      strategy:
+      - 75
+      - 90
+      negotiation:
+      - 70
+      - 85
+    personality_defaults:
+      ruthlessness:
+      - 0.7
+      - 0.95
+      cunning:
+      - 0.7
+      - 0.9
+      ambition:
+      - 0.6
+      - 0.9
+    typical_flaws:
+    - paranoid
+    - brutal
+    - too many enemies
+  journalist:
+    essence_template: A {adjective} journalist digging for {motivation}
+    adjective_options:
+    - dogged
+    - idealistic
+    - cynical
+    - ambitious
+    - fearless
+    motivation_options:
+    - the truth
+    - the story
+    - exposure
+    - justice
+    - fame
+    attributes:
+      intelligence:
+      - 70
+      - 85
+      perception:
+      - 75
+      - 90
+      charisma:
+      - 60
+      - 80
+      willpower:
+      - 65
+      - 80
+      streetwise:
+      - 55
+      - 75
+    skills:
+      investigation:
+      - 75
+      - 90
+      writing:
+      - 70
+      - 85
+      persuasion:
+      - 65
+      - 80
+      research:
+      - 70
+      - 85
+    personality_defaults:
+      curiosity:
+      - 0.8
+      - 0.95
+      persistence:
+      - 0.7
+      - 0.9
+      idealism:
+      - 0.5
+      - 0.8
+    typical_flaws:
+    - nosy
+    - in over their head
+    - compromised
+  cabaret_singer:
+    essence_template: A {adjective} singer performing for {motivation}
+    adjective_options:
+    - sultry
+    - world-weary
+    - talented
+    - mysterious
+    - desperate
+    motivation_options:
+    - survival
+    - escape
+    - fame
+    - love
+    - a better life
+    attributes:
+      charisma:
+      - 80
+      - 95
+      perception:
+      - 60
+      - 80
+      willpower:
+      - 55
+      - 75
+      intelligence:
+      - 50
+      - 70
+      streetwise:
+      - 60
+      - 80
+    skills:
+      performance:
+      - 80
+      - 95
+      persuasion:
+      - 65
+      - 80
+      charm:
+      - 75
+      - 90
+      observation:
+      - 60
+      - 80
+    personality_defaults:
+      charm:
+      - 0.7
+      - 0.9
+      resilience:
+      - 0.6
+      - 0.85
+      worldliness:
+      - 0.6
+      - 0.85
+    typical_flaws:
+    - entangled in drama
+    - dangerous connections
+    - haunted
+western:
+  gunslinger:
+    essence_template: A {adjective} gunslinger riding for {motivation}
+    adjective_options:
+    - deadly
+    - legendary
+    - wandering
+    - haunted
+    - quick
+    motivation_options:
+    - revenge
+    - justice
+    - freedom
+    - redemption
+    - the next job
+    attributes:
+      marksmanship:
+      - 80
+      - 95
+      toughness:
+      - 65
+      - 85
+      grit:
+      - 75
+      - 90
+      perception:
+      - 70
+      - 85
+      survival:
+      - 60
+      - 80
+    skills:
+      quickdraw:
+      - 85
+      - 95
+      shooting:
+      - 80
+      - 95
+      intimidation:
+      - 65
+      - 85
+      riding:
+      - 70
+      - 85
+    personality_defaults:
+      independence:
+      - 0.8
+      - 0.95
+      deadliness:
+      - 0.7
+      - 0.9
+      honor:
+      - 0.4
+      - 0.8
+    typical_flaws:
+    - haunted past
+    - wanted
+    - lone wolf
+  sheriff:
+    essence_template: A {adjective} sheriff protecting {motivation}
+    adjective_options:
+    - steadfast
+    - aging
+    - incorruptible
+    - tough
+    - weary
+    motivation_options:
+    - the town
+    - the law
+    - the innocent
+    - order
+    - peace
+    attributes:
+      grit:
+      - 70
+      - 90
+      marksmanship:
+      - 65
+      - 85
+      perception:
+      - 65
+      - 80
+      charisma:
+      - 55
+      - 75
+      toughness:
+      - 60
+      - 80
+    skills:
+      law_enforcement:
+      - 75
+      - 90
+      shooting:
+      - 70
+      - 85
+      investigation:
+      - 60
+      - 80
+      leadership:
+      - 65
+      - 85
+    personality_defaults:
+      duty:
+      - 0.8
+      - 0.95
+      courage:
+      - 0.7
+      - 0.9
+      fairness:
+      - 0.6
+      - 0.85
+    typical_flaws:
+    - aging
+    - overwhelmed
+    - rigid
+  outlaw:
+    essence_template: A {adjective} outlaw running from {motivation}
+    adjective_options:
+    - notorious
+    - desperate
+    - cunning
+    - ruthless
+    - charming
+    motivation_options:
+    - the law
+    - their past
+    - enemies
+    - fate
+    - everything
+    attributes:
+      grit:
+      - 70
+      - 85
+      survival:
+      - 70
+      - 90
+      marksmanship:
+      - 65
+      - 85
+      toughness:
+      - 60
+      - 80
+      perception:
+      - 60
+      - 75
+    skills:
+      robbery:
+      - 70
+      - 90
+      shooting:
+      - 70
+      - 85
+      riding:
+      - 75
+      - 90
+      evasion:
+      - 70
+      - 85
+    personality_defaults:
+      independence:
+      - 0.8
+      - 0.95
+      recklessness:
+      - 0.6
+      - 0.85
+      cunning:
+      - 0.6
+      - 0.85
+    typical_flaws:
+    - wanted
+    - reckless
+    - untrustworthy
+  prospector:
+    essence_template: A {adjective} prospector searching for {motivation}
+    adjective_options:
+    - grizzled
+    - optimistic
+    - desperate
+    - eccentric
+    - experienced
+    motivation_options:
+    - gold
+    - fortune
+    - the motherlode
+    - redemption
+    - a new start
+    attributes:
+      survival:
+      - 75
+      - 90
+      toughness:
+      - 70
+      - 85
+      grit:
+      - 70
+      - 90
+      perception:
+      - 60
+      - 80
+      marksmanship:
+      - 45
+      - 65
+    skills:
+      mining:
+      - 80
+      - 95
+      survival:
+      - 75
+      - 90
+      geology:
+      - 70
+      - 85
+      endurance:
+      - 75
+      - 90
+    personality_defaults:
+      optimism:
+      - 0.5
+      - 0.8
+      resilience:
+      - 0.7
+      - 0.9
+      independence:
+      - 0.7
+      - 0.9
+    typical_flaws:
+    - obsessed with gold
+    - eccentric
+    - isolated
+  bounty_hunter:
+    essence_template: A {adjective} bounty hunter tracking {motivation}
+    adjective_options:
+    - relentless
+    - professional
+    - ruthless
+    - skilled
+    - legendary
+    motivation_options:
+    - bounties
+    - justice
+    - profit
+    - reputation
+    - the hunt
+    attributes:
+      perception:
+      - 75
+      - 90
+      marksmanship:
+      - 75
+      - 90
+      grit:
+      - 70
+      - 85
+      toughness:
+      - 65
+      - 80
+      survival:
+      - 70
+      - 85
+    skills:
+      tracking:
+      - 85
+      - 95
+      shooting:
+      - 75
+      - 90
+      investigation:
+      - 70
+      - 85
+      combat:
+      - 70
+      - 85
+    personality_defaults:
+      determination:
+      - 0.8
+      - 0.95
+      pragmatism:
+      - 0.7
+      - 0.9
+      ruthlessness:
+      - 0.5
+      - 0.8
+    typical_flaws:
+    - morally flexible
+    - isolated
+    - many enemies
+  rancher:
+    essence_template: A {adjective} rancher defending {motivation}
+    adjective_options:
+    - stubborn
+    - proud
+    - hardworking
+    - traditional
+    - family
+    motivation_options:
+    - their land
+    - their family
+    - their legacy
+    - their way of life
+    - what's theirs
+    attributes:
+      toughness:
+      - 70
+      - 85
+      grit:
+      - 75
+      - 90
+      survival:
+      - 65
+      - 80
+      charisma:
+      - 50
+      - 70
+      marksmanship:
+      - 55
+      - 75
+    skills:
+      animal_handling:
+      - 80
+      - 95
+      ranching:
+      - 85
+      - 95
+      riding:
+      - 75
+      - 85
+      leadership:
+      - 60
+      - 80
+    personality_defaults:
+      stubbornness:
+      - 0.7
+      - 0.9
+      pride:
+      - 0.6
+      - 0.85
+      traditionalism:
+      - 0.6
+      - 0.85
+    typical_flaws:
+    - stubborn
+    - resistant to change
+    - hot-tempered
+horror:
+  investigator:
+    essence_template: An {adjective} investigator seeking {motivation}
+    adjective_options:
+    - obsessed
+    - rational
+    - haunted
+    - determined
+    - doomed
+    motivation_options:
+    - answers
+    - the truth
+    - understanding
+    - to stop it
+    - escape
+    attributes:
+      intelligence:
+      - 70
+      - 85
+      perception:
+      - 75
+      - 90
+      willpower:
+      - 65
+      - 80
+      sanity:
+      - 40
+      - 70
+      knowledge:
+      - 70
+      - 85
+    skills:
+      investigation:
+      - 80
+      - 95
+      research:
+      - 75
+      - 90
+      occult_knowledge:
+      - 60
+      - 85
+      deduction:
+      - 70
+      - 85
+    personality_defaults:
+      curiosity:
+      - 0.8
+      - 0.95
+      rationality:
+      - 0.6
+      - 0.85
+      obsession:
+      - 0.5
+      - 0.8
+    typical_flaws:
+    - obsessed
+    - sanity slipping
+    - isolated
+  survivor:
+    essence_template: A {adjective} survivor clinging to {motivation}
+    adjective_options:
+    - traumatized
+    - desperate
+    - resourceful
+    - broken
+    - resilient
+    motivation_options:
+    - life
+    - sanity
+    - hope
+    - others
+    - escape
+    attributes:
+      willpower:
+      - 70
+      - 90
+      fortitude:
+      - 65
+      - 85
+      perception:
+      - 60
+      - 80
+      sanity:
+      - 30
+      - 60
+      intelligence:
+      - 50
+      - 70
+    skills:
+      survival:
+      - 75
+      - 90
+      stealth:
+      - 70
+      - 85
+      resourcefulness:
+      - 75
+      - 90
+      endurance:
+      - 70
+      - 85
+    personality_defaults:
+      fear:
+      - 0.6
+      - 0.9
+      determination:
+      - 0.7
+      - 0.95
+      trauma:
+      - 0.6
+      - 0.9
+    typical_flaws:
+    - traumatized
+    - paranoid
+    - haunted
+  occultist:
+    essence_template: A {adjective} occultist dabbling in {motivation}
+    adjective_options:
+    - reckless
+    - knowledgeable
+    - corrupted
+    - seeking
+    - doomed
+    motivation_options:
+    - forbidden lore
+    - dark power
+    - understanding
+    - the beyond
+    - secrets
+    attributes:
+      knowledge:
+      - 75
+      - 90
+      willpower:
+      - 60
+      - 80
+      intelligence:
+      - 70
+      - 85
+      sanity:
+      - 30
+      - 60
+      perception:
+      - 65
+      - 80
+    skills:
+      occult:
+      - 85
+      - 95
+      ritual_magic:
+      - 75
+      - 90
+      forbidden_lore:
+      - 80
+      - 95
+      languages:
+      - 70
+      - 85
+    personality_defaults:
+      curiosity:
+      - 0.8
+      - 0.95
+      recklessness:
+      - 0.6
+      - 0.85
+      corruption:
+      - 0.4
+      - 0.7
+    typical_flaws:
+    - corrupted
+    - addicted to knowledge
+    - damned
+  monster_hunter:
+    essence_template: A {adjective} hunter stalking {motivation}
+    adjective_options:
+    - grim
+    - experienced
+    - obsessed
+    - scarred
+    - determined
+    motivation_options:
+    - the unnatural
+    - revenge
+    - to save others
+    - the hunt
+    - redemption
+    attributes:
+      fortitude:
+      - 75
+      - 90
+      willpower:
+      - 70
+      - 85
+      perception:
+      - 70
+      - 85
+      sanity:
+      - 40
+      - 65
+      knowledge:
+      - 60
+      - 80
+    skills:
+      combat:
+      - 80
+      - 95
+      tracking:
+      - 75
+      - 90
+      occult_knowledge:
+      - 65
+      - 85
+      survival:
+      - 70
+      - 85
+    personality_defaults:
+      determination:
+      - 0.8
+      - 0.95
+      grimness:
+      - 0.7
+      - 0.9
+      vigilance:
+      - 0.7
+      - 0.9
+    typical_flaws:
+    - obsessed
+    - scarred
+    - isolated
+  academic:
+    essence_template: A {adjective} academic pursuing {motivation}
+    adjective_options:
+    - brilliant
+    - naive
+    - arrogant
+    - skeptical
+    - doomed
+    motivation_options:
+    - knowledge
+    - proof
+    - understanding
+    - their theory
+    - the truth
+    attributes:
+      intelligence:
+      - 80
+      - 95
+      knowledge:
+      - 80
+      - 95
+      perception:
+      - 60
+      - 75
+      sanity:
+      - 50
+      - 75
+      willpower:
+      - 50
+      - 70
+    skills:
+      research:
+      - 85
+      - 95
+      analysis:
+      - 80
+      - 95
+      academics:
+      - 85
+      - 95
+      languages:
+      - 70
+      - 85
+    personality_defaults:
+      intellectualism:
+      - 0.8
+      - 0.95
+      skepticism:
+      - 0.6
+      - 0.85
+      arrogance:
+      - 0.4
+      - 0.7
+    typical_flaws:
+    - naive
+    - arrogant
+    - unprepared for reality
+  cultist:
+    essence_template: A {adjective} cultist devoted to {motivation}
+    adjective_options:
+    - fanatical
+    - corrupted
+    - enlightened
+    - mad
+    - chosen
+    motivation_options:
+    - dark powers
+    - the prophecy
+    - their master
+    - transformation
+    - the end
+    attributes:
+      willpower:
+      - 60
+      - 80
+      knowledge:
+      - 55
+      - 75
+      sanity:
+      - 10
+      - 40
+      fortitude:
+      - 50
+      - 70
+      charisma:
+      - 50
+      - 70
+    skills:
+      ritual:
+      - 75
+      - 90
+      occult:
+      - 70
+      - 85
+      persuasion:
+      - 60
+      - 80
+      devotion:
+      - 80
+      - 95
+    personality_defaults:
+      fanaticism:
+      - 0.8
+      - 0.95
+      madness:
+      - 0.6
+      - 0.9
+      devotion:
+      - 0.8
+      - 0.95
+    typical_flaws:
+    - insane
+    - corrupted
+    - inhuman
