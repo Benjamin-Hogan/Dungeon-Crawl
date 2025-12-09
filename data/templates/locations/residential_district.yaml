@@ -1,0 +1,103 @@
+# Residential District - Procedural Location Template
+# Neighborhood with homes, families, and everyday life
+
+template_type: location
+id: residential_district
+
+scene_structure:
+  type: neighborhood
+  setting: colonial_housing
+  atmosphere:
+    - peaceful
+    - busy
+    - poor
+    - middle_class
+    - wealthy
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+    - night
+  weather:
+    - sunny
+    - overcast
+    - rainy
+
+npcs:
+  crowd:
+    count:
+      min: 10
+      max: 40
+    types:
+      - housewife
+      - child
+      - elderly
+      - servant
+      - tradesman
+      - guard
+
+  special_encounters:
+    - archetype: local_gossip
+      trigger: random
+      knows_everything: true
+      talkative: true
+
+    - archetype: street_urchin
+      trigger: random
+      quick: true
+      knows_shortcuts: true
+
+random_events:
+  - event_type: neighborhood_gossip
+    chance: 40%
+    description: Neighbors are talking about local events
+    topics:
+      - scandal
+      - crime
+      - celebration
+      - newcomers
+
+  - event_type: street_vendor
+    chance: 25%
+    description: A vendor is selling goods door-to-door
+    sells: household_items
+
+  - event_type: theft
+    chance: 15%
+    description: Someone's home has been robbed
+    investigation_opportunity: true
+
+points_of_interest:
+  - type: houses
+    count: many
+    description: Residential homes
+    can_knock: true
+
+  - type: well
+    description: Community well
+    gathering_place: true
+
+  - type: gardens
+    description: Small gardens
+    may_contain: herbs
+
+atmosphere_details:
+  sounds:
+    - children_playing
+    - doors_closing
+    - conversations
+    - animals
+
+  smells:
+    - cooking_food
+    - flowers
+    - smoke
+
+sub_scenes:
+  - trigger: knock_on_door
+    generates: house_visit
+    reception_varies: true
+
+  - trigger: talk_to_locals
+    generates: neighborhood_conversation
+    learn: local_knowledge

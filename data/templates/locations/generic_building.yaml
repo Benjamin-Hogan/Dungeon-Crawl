@@ -1,0 +1,95 @@
+# Generic Building - Fallback Template
+# Used when player requests an unexpected location type
+
+template_type: location
+id: generic_building
+
+scene_structure:
+  type: building
+  setting: generic_colonial
+  atmosphere:
+    - quiet
+    - busy
+    - old
+    - new
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+  weather:
+    - sunny
+    - overcast
+    - rainy
+
+npcs:
+  crowd:
+    count:
+      min: 2
+      max: 15
+    types:
+      - local
+      - worker
+      - visitor
+      - owner
+
+  special_encounters:
+    - archetype: building_owner
+      trigger: always
+      personality:
+        - helpful
+        - suspicious
+        - friendly
+        - busy
+
+random_events:
+  - event_type: interesting_person
+    chance: 30%
+    description: You meet someone interesting
+    conversation_opportunity: true
+
+  - event_type: something_happens
+    chance: 20%
+    description: An event unfolds
+    varies: true
+
+points_of_interest:
+  - type: entrance
+    description: The main entrance
+    accessible: true
+
+  - type: interior
+    description: The interior space
+    can_explore: true
+
+vendors:
+  count:
+    min: 0
+    max: 2
+  types:
+    - type: local_vendor
+      weight: 100
+      sells:
+        - common_goods
+        - local_items
+
+atmosphere_details:
+  sounds:
+    - normal_activity
+    - conversations
+    - footsteps
+
+  smells:
+    - generic
+    - varies
+
+sub_scenes:
+  - trigger: talk_to_owner
+    generates: generic_conversation
+    topics:
+      - local_area
+      - directions
+      - services
+
+  - trigger: look_around
+    generates: exploration
+    reveals: local_information

@@ -1,0 +1,91 @@
+id: opening_tavern
+multiverse_checks:
+- condition: pirate_king_dead
+  reference_text: 'You notice wanted posters on the wall - but the Pirate King''s
+
+    face has been crossed out. His reign ended in another life,
+
+    another world.
+
+    '
+natural_language:
+  keywords:
+    approach:
+    - approach
+    - walk
+    - go to
+    - meet
+    examine:
+    - look
+    - search
+    - examine
+    - inspect
+    - investigate
+    intimidate:
+    - intimidate
+    - threaten
+    - menace
+    - scare
+    talk:
+    - talk
+    - speak
+    - ask
+    - chat
+    - conversation
+  mappings:
+  - keywords:
+    - talk
+    - bartender
+    maps_to: talk_bartender
+  - keywords:
+    - approach
+    - figure
+    - hooded
+    maps_to: approach_figure
+  - keywords:
+    - look
+    - around
+    - room
+    maps_to: examine_room
+options:
+- goto: meet_mysterious_contact
+  id: approach_figure
+  text: Approach the hooded figure
+- goto: bartender_conversation
+  id: talk_bartender
+  skill_check:
+    dc: 12
+    on_failure: bartender_dismissive
+    on_success: bartender_helpful
+    skills:
+    - persuasion
+    - intimidation
+  text: Talk to the bartender
+- goto: room_examination
+  id: examine_room
+  skill_check:
+    dc: 15
+    on_failure: miss_details
+    on_success: notice_trap
+    skills:
+    - perception
+    - investigation
+  text: Look around carefully
+- cost:
+    gold: 5
+  goto: wait_for_contact
+  id: order_drink
+  text: Order a drink and wait
+text: 'The salty air of Port Royale fills your lungs as you push through
+
+  the doors of the Rusty Anchor. The tavern reeks of rum and
+
+  desperation. Hardened sailors eye you suspiciously as you enter.
+
+
+  A hooded figure sits alone in the far corner, nursing a drink.
+
+  The bartender polishes a glass, watching everyone carefully.
+
+  '
+title: The Rusty Anchor

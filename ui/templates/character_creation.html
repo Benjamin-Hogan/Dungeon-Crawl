@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Creation - Multiverse RPG</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="character-creation">
+            <h1>CHARACTER CREATION</h1>
+            <p class="subtitle">Define your legend</p>
+
+            <form id="character-form">
+                <div class="form-section">
+                    <label for="name">Character Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your character's name">
+                </div>
+
+                <div class="form-section">
+                    <label>Race</label>
+                    <select id="race" name="race" required>
+                        <option value="">Choose your race...</option>
+                        {% for race_id, race_data in races.items() %}
+                        <option value="{{ race_id }}">{{ race_data.name }} - {{ race_data.description }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-section">
+                    <label>Class</label>
+                    <select id="class" name="class" required>
+                        <option value="">Choose your class...</option>
+                        {% for class_id, class_data in classes.items() %}
+                        <option value="{{ class_id }}">{{ class_data.name }} - {{ class_data.description }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-section">
+                    <label>Background</label>
+                    <select id="background" name="background" required>
+                        <option value="">Choose your background...</option>
+                        {% for bg_id, bg_data in backgrounds.items() %}
+                        <option value="{{ bg_id }}">{{ bg_data.name }} - {{ bg_data.description }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">CREATE CHARACTER</button>
+                    <a href="/" class="btn btn-secondary">CANCEL</a>
+                </div>
+            </form>
+
+            <div id="character-preview" style="display:none; margin-top: 30px;">
+                <h2>Character Created!</h2>
+                <div id="preview-content"></div>
+                <button onclick="startAdventure()" class="btn btn-primary">BEGIN ADVENTURE</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('character-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = {
+                name: document.getElementById('name').value,
+                race: document.getElementById('race').value,
+                class: document.getElementById('class').value,
+                background: document.getElementById('background').value
+            };
+
+            try {
+                const response = await fetch('/character/create', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    // Show character preview
+                    const preview = document.getElementById('character-preview');
+                    const content = document.getElementById('preview-content');
+
+                    const char = data.character;
+
+                    content.innerHTML = `
+                        <div class="char-sheet-preview">
+                            <h3>${char.name}</h3>
+                            <p>${char.race} ${char.class} (${char.background})</p>
+                            <div class="stats">
+                                <p>HP: ${char.combat.hp}/${char.combat.max_hp}</p>
+                                <p>AC: ${char.combat.ac}</p>
+                            </div>
+                        </div>
+                    `;
+
+                    document.getElementById('character-form').style.display = 'none';
+                    preview.style.display = 'block';
+                } else {
+                    alert('Error: ' + data.error);
+                }
+            } catch (error) {
+                alert('Error creating character: ' + error.message);
+            }
+        });
+
+        function startAdventure() {
+            window.location.href = '/game';
+        }
+    </script>
+</body>
+</html>

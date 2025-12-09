@@ -1,0 +1,162 @@
+# Armor
+# Defines armor with AC bonuses, properties, and values
+
+armor:
+  # Light Armor
+  leather_armor:
+    name: "Leather Armor"
+    description: "Boiled leather provides basic protection"
+    ac_bonus: 1
+    armor_type: "light"
+    properties: []
+    value: 10
+
+  leather_vest:
+    name: "Leather Vest"
+    description: "Reinforced leather vest for mobility"
+    ac_bonus: 2
+    armor_type: "light"
+    properties: ["flexible"]
+    value: 15
+
+  studded_leather:
+    name: "Studded Leather"
+    description: "Leather reinforced with metal studs"
+    ac_bonus: 2
+    armor_type: "light"
+    properties: []
+    value: 45
+
+  # Medium Armor
+  hide_armor:
+    name: "Hide Armor"
+    description: "Thick animal hides"
+    ac_bonus: 2
+    armor_type: "medium"
+    properties: []
+    value: 10
+
+  scale_mail:
+    name: "Scale Mail"
+    description: "Overlapping metal scales"
+    ac_bonus: 4
+    armor_type: "medium"
+    properties: ["disadvantage_stealth"]
+    value: 50
+
+  breastplate:
+    name: "Breastplate"
+    description: "Fitted metal chest protection"
+    ac_bonus: 4
+    armor_type: "medium"
+    properties: []
+    value: 400
+
+  # Heavy Armor
+  chain_mail:
+    name: "Chain Mail"
+    description: "Interlocking metal rings"
+    ac_bonus: 6
+    armor_type: "heavy"
+    properties: ["disadvantage_stealth", "strength_required_13"]
+    value: 75
+
+  plate_armor:
+    name: "Plate Armor"
+    description: "Full suit of articulated metal plates"
+    ac_bonus: 8
+    armor_type: "heavy"
+    properties: ["disadvantage_stealth", "strength_required_15"]
+    value: 1500
+
+  # Modern Armor
+  kevlar_vest:
+    name: "Kevlar Vest"
+    description: "Bulletproof vest"
+    ac_bonus: 3
+    armor_type: "light"
+    properties: ["ballistic_protection"]
+    value: 500
+
+  combat_armor:
+    name: "Combat Armor"
+    description: "Military-grade tactical armor"
+    ac_bonus: 5
+    armor_type: "medium"
+    properties: ["ballistic_protection"]
+    value: 2000
+
+  powered_armor:
+    name: "Powered Armor"
+    description: "Mechanized exoskeleton with integrated systems"
+    ac_bonus: 8
+    armor_type: "heavy"
+    properties: ["powered", "strength_enhancement"]
+    value: 10000
+
+  # Sci-Fi Armor
+  light_armor:
+    name: "Light Armor"
+    description: "Synthetic fiber protection"
+    ac_bonus: 2
+    armor_type: "light"
+    properties: ["breathable"]
+    value: 300
+
+  energy_shield:
+    name: "Energy Shield"
+    description: "Personal force field generator"
+    ac_bonus: 4
+    armor_type: "shield"
+    properties: ["energy", "rechargeable"]
+    value: 5000
+
+  # Clothing/Minimal
+  robes:
+    name: "Robes"
+    description: "Flowing wizard's robes"
+    ac_bonus: 0
+    armor_type: "clothing"
+    properties: ["arcane_focus"]
+    value: 5
+
+  fine_clothes:
+    name: "Fine Clothes"
+    description: "High-quality formal attire"
+    ac_bonus: 0
+    armor_type: "clothing"
+    properties: ["social_bonus"]
+    value: 30
+
+  trench_coat:
+    name: "Trench Coat"
+    description: "Long coat favored by detectives"
+    ac_bonus: 1
+    armor_type: "clothing"
+    properties: ["concealment"]
+    value: 25
+
+  leather_duster:
+    name: "Leather Duster"
+    description: "Long coat for harsh environments"
+    ac_bonus: 1
+    armor_type: "clothing"
+    properties: ["weather_resistant"]
+    value: 50
+
+  # Shields
+  shield:
+    name: "Shield"
+    description: "Wooden or metal shield"
+    ac_bonus: 2
+    armor_type: "shield"
+    properties: []
+    value: 10
+
+  riot_shield:
+    name: "Riot Shield"
+    description: "Modern protective shield"
+    ac_bonus: 3
+    armor_type: "shield"
+    properties: ["transparent"]
+    value: 150

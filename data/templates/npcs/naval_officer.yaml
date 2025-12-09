@@ -1,0 +1,25 @@
+# Naval Officer - Military officer with urgent orders
+# Quest NPC for plague ship and other naval matters
+
+archetype: naval_officer
+
+name_format: "{rank} {first_name} {surname}"
+name_pools:
+  rank: [Lieutenant, Commander, Captain, Ensign]
+  first_name: [James, William, Robert, Charles, Edward]
+  surname: [Drake, Nelson, Blake, Hawkins, Raleigh]
+
+appearance:
+  age: {min: 25, max: 50}
+  build: [trim, athletic, muscular]
+  distinctive_feature: [naval_uniform, sword_at_side, medals, spyglass]
+
+personality_traits:
+  primary: [duty_bound, urgent, professional, decisive]
+  secondary: [tactical_mind, loyal_to_crown, experienced]
+
+current_goal:
+  - type: protect_the_port
+    has_authority: moderate
+    follows_orders: strictly
+    willing_to_act: when_necessary

@@ -1,0 +1,20 @@
+archetype: card_shark
+
+name_format: "{nickname} {surname}"
+name_pools:
+  nickname: [Lucky, Ace, Slick, Fingers, Smooth]
+  surname: [Jack, Sam, Lou, Pete, Roy]
+
+appearance:
+  age: {min: 25, max: 50}
+  build: [slim, average, lean]
+  distinctive_feature: [quick_hands, cold_eyes, charming_smile, fancy_rings]
+
+personality_traits:
+  primary: [cunning, charming, greedy, patient]
+  secondary: [cheating, observant, calculating]
+
+current_goal:
+  - type: running_card_game
+    cheating: maybe
+    buy_in: {min: 10, max: 100}

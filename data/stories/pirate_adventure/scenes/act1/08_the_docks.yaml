@@ -1,0 +1,33 @@
+id: the_docks
+options:
+- goto: meet_captain
+  id: approach_captain
+  text: Approach the captain
+- id: look_for_other_ships
+  skill_check:
+    dc: 13
+    on_failure: no_other_ships
+    on_success: find_alternative_ship
+    skills:
+    - perception
+    - investigation
+  text: Look for other vessels
+- goto: port_royale_street
+  id: return_to_street
+  text: Return to the main street
+text: 'The docks are alive with activity. Ships bob in the harbor,
+
+  sailors load cargo, and gulls cry overhead.
+
+
+  You need a ship to reach Skull Reef - or at least passage
+
+  on one.
+
+
+  A weather-beaten captain stands near a sleek sloop,
+
+  barking orders at their crew.
+
+  '
+title: The Docks

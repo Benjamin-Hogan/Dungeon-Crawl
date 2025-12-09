@@ -1,0 +1,23 @@
+id: fight_victory
+options:
+- goto: read_mysterious_letter
+  id: read_letter
+  text: Read the letter
+- goto: port_royale_street
+  id: leave_after_fight
+  text: Leave before the guards arrive
+rewards:
+  item: mysterious_letter
+text: 'The thugs lie groaning on the tavern floor.
+
+  The hooded figure has fled, but they dropped something -
+
+  a sealed letter.
+
+
+  You pick it up. The seal bears a strange symbol:
+
+  a pearl dripping blood.
+
+  '
+title: Victory

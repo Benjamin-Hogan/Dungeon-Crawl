@@ -1,0 +1,118 @@
+# Character Races
+# Defines playable races with stat bonuses and abilities
+
+races:
+  human:
+    name: "Human"
+    description: "Versatile and ambitious, humans adapt to any situation"
+    stat_bonuses:
+      all_stats: 1
+    abilities: []
+
+  half_orc:
+    name: "Half-Orc"
+    description: "Strong and intimidating, born of two worlds"
+    stat_bonuses:
+      strength: 2
+      constitution: 1
+    abilities:
+      - name: "Relentless Endurance"
+        description: "Once per rest, drop to 1 HP instead of 0"
+
+  elf:
+    name: "Elf"
+    description: "Graceful and perceptive, attuned to magic and nature"
+    stat_bonuses:
+      dexterity: 2
+      intelligence: 1
+    abilities:
+      - name: "Darkvision"
+        description: "Can see in dim light and darkness"
+      - name: "Keen Senses"
+        description: "Advantage on Perception checks"
+
+  dwarf:
+    name: "Dwarf"
+    description: "Hardy and resilient, masters of stone and steel"
+    stat_bonuses:
+      constitution: 2
+      strength: 1
+    abilities:
+      - name: "Dwarven Resilience"
+        description: "Advantage against poison"
+      - name: "Stonecunning"
+        description: "Advantage on checks related to stonework"
+
+  halfling:
+    name: "Halfling"
+    description: "Small but lucky, quick and resourceful"
+    stat_bonuses:
+      dexterity: 2
+      charisma: 1
+    abilities:
+      - name: "Lucky"
+        description: "Can reroll natural 1s"
+      - name: "Brave"
+        description: "Advantage against being frightened"
+
+  android:
+    name: "Android"
+    description: "Synthetic being with enhanced processing and durability"
+    stat_bonuses:
+      intelligence: 2
+      constitution: 1
+    abilities:
+      - name: "Machine Resilience"
+        description: "Resistance to poison and disease"
+      - name: "Integrated Systems"
+        description: "Advantage on Technology checks"
+
+  mutant:
+    name: "Mutant"
+    description: "Changed by radiation or experiments, unpredictable but powerful"
+    stat_bonuses:
+      strength: 1
+      constitution: 1
+      charisma: -1
+    abilities:
+      - name: "Adaptive Biology"
+        description: "Resistance to one damage type (chosen at creation)"
+      - name: "Unstable"
+        description: "Can push limits for extra power at a cost"
+
+  tiefling:
+    name: "Tiefling"
+    description: "Infernal heritage grants dark charisma and fire resistance"
+    stat_bonuses:
+      charisma: 2
+      intelligence: 1
+    abilities:
+      - name: "Hellish Resistance"
+        description: "Resistance to fire damage"
+      - name: "Infernal Legacy"
+        description: "Can cast minor fire magic"
+
+  dragonborn:
+    name: "Dragonborn"
+    description: "Draconic warriors with breath weapons and scales"
+    stat_bonuses:
+      strength: 2
+      charisma: 1
+    abilities:
+      - name: "Breath Weapon"
+        description: "Can unleash elemental breath attack"
+      - name: "Damage Resistance"
+        description: "Resistant to one element type"
+
+  cyborg:
+    name: "Cyborg"
+    description: "Human enhanced with cybernetic implants"
+    stat_bonuses:
+      strength: 1
+      intelligence: 1
+      dexterity: 1
+    abilities:
+      - name: "Cybernetic Enhancement"
+        description: "One stat can exceed normal limits"
+      - name: "Interface"
+        description: "Can directly connect to computer systems"

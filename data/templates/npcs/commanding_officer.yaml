@@ -1,0 +1,21 @@
+archetype: commanding_officer
+
+name_format: "{rank} {first_name} {surname}"
+name_pools:
+  rank: [Captain, Major, Colonel, Commander]
+  first_name: [Richard, Edward, Henry, Charles, William]
+  surname: [Norrington, Groves, Gillette, Sparrow, Turner]
+
+appearance:
+  age: {min: 35, max: 60}
+  build: [trim, sturdy, commanding]
+  distinctive_feature: [military_bearing, uniform, medals, stern_face]
+
+personality_traits:
+  primary: [authoritative, strict, honorable, ruthless]
+  secondary: [disciplined, experienced, commanding]
+
+current_goal:
+  - type: maintain_order
+    has_authority: absolute
+    military_mindset: true

@@ -1,0 +1,75 @@
+# Smuggler's Den - Procedural Location Template
+# Hidden criminal hideout
+
+template_type: location
+id: smugglers_den
+
+scene_structure:
+  type: criminal_hideout
+  setting: underground
+  atmosphere:
+    - secretive
+    - dangerous
+    - busy
+    - paranoid
+  security_level:
+    - high
+    - extreme
+
+npcs:
+  crowd:
+    count:
+      min: 5
+      max: 20
+    types:
+      - smuggler
+      - fence
+      - thief
+      - criminal
+
+  special_encounters:
+    - archetype: crime_boss
+      trigger: conditional
+      dangerous: true
+      has_power: absolute
+
+random_events:
+  - event_type: deal_in_progress
+    chance: 40%
+    description: Criminals are conducting illegal business
+    can_observe: true
+    can_interrupt: risky
+
+  - event_type: hiding_from_law
+    chance: 25%
+    description: Someone is hiding from authorities
+    tense: true
+
+points_of_interest:
+  - type: contraband_storage
+    description: Hidden cache of illegal goods
+    guarded: always
+
+  - type: secret_entrance
+    description: Hidden exit tunnel
+    emergency_escape: true
+
+atmosphere_details:
+  sounds:
+    - hushed_conversations
+    - creaking_boards
+    - distant_dripping
+
+  smells:
+    - mildew
+    - tobacco
+    - alcohol
+
+sub_scenes:
+  - trigger: purchase_contraband
+    generates: illegal_transaction
+    risk: high
+
+  - trigger: join_smuggling_ring
+    generates: criminal_recruitment
+    consequences: lasting

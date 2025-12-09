@@ -1,0 +1,86 @@
+# Jungle Path - Procedural Location Template
+# Dense tropical wilderness
+
+template_type: location
+id: jungle_path
+
+scene_structure:
+  type: wilderness
+  setting: tropical_jungle
+  atmosphere:
+    - dense
+    - dangerous
+    - mysterious
+    - humid
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+  weather:
+    - humid
+    - rainy
+    - stormy
+
+npcs:
+  crowd:
+    count:
+      min: 0
+      max: 5
+    types:
+      - explorer
+      - hermit
+      - indigenous_person
+      - lost_traveler
+
+random_events:
+  - event_type: dangerous_animal
+    chance: 35%
+    description: A wild animal appears
+    animal_type:
+      - jaguar
+      - snake
+      - wild_boar
+    triggers_combat: maybe
+
+  - event_type: hidden_ruins
+    chance: 20%
+    description: Ancient ruins are discovered
+    exploration_opportunity: true
+
+  - event_type: tropical_storm
+    chance: 15%
+    description: A sudden storm strikes
+    creates_hazard: true
+
+points_of_interest:
+  - type: ancient_temple
+    description: Overgrown temple ruins
+    contains: treasure_and_traps
+
+  - type: waterfall
+    description: Hidden waterfall
+    behind_it: secret_cave
+
+  - type: quicksand
+    description: Dangerous quicksand pit
+    skill_check:
+      type: perception
+      dc: 13
+
+atmosphere_details:
+  sounds:
+    - bird_calls
+    - insect_buzzing
+    - rustling_leaves
+    - distant_roars
+
+  smells:
+    - vegetation
+    - earth
+    - flowers
+
+sub_scenes:
+  - trigger: explore_ruins
+    generates: ancient_exploration
+    danger: high
+    reward: high

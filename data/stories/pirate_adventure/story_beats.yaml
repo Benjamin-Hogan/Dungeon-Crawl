@@ -1,0 +1,338 @@
+# Story Beats - Dynamic Quest Injection System
+# Quests that can appear in any procedurally generated location
+# Player actions (or inactions) have real consequences
+
+story_id: pirate_adventure
+
+# CRITICAL QUESTS - World-altering consequences
+critical_quests:
+  - id: kill_evil_wizard
+    title: "Stop the Dark Wizard"
+    priority: critical
+    deadline_days: 3
+
+    description: "An evil wizard threatens to destroy the world in 3 days"
+
+    # Where this quest can appear
+    valid_locations:
+      - temple
+      - governors_mansion
+      - pirate_tavern
+      - coastal_market
+
+    # NPC who delivers the quest
+    spawns_npc:
+      archetype: wizard_informant
+      personality: terrified
+      urgency: desperate
+      dialogue_opener: "Please, you must listen! The world is doomed!"
+      quest_info: "A dark wizard in the northern tower is performing a ritual. In 3 days, the world will burn unless someone stops him!"
+
+    # What happens if player ignores this quest
+    consequences:
+      if_ignored_and_timer_expires:
+        # Roll for multiverse intervention
+        multiverse_check:
+          enabled: true
+          success_chance: 40%  # 40% chance another timeline's hero saves the day
+
+          on_multiverse_success:
+            outcome: world_saved_by_other_hero
+            narrative: "As the third day dawns, dark clouds gather... but suddenly dissipate. News arrives from a traveling merchant: 'A hero from distant lands slew the wizard just in time!' The world is saved, though not by your hand."
+            sets_flags:
+              - wizard_dead_alternate_timeline
+              - player_inaction_noted
+            reputation_change: -20  # People know you did nothing
+
+          on_multiverse_failure:
+            outcome: world_destruction
+            narrative: "The third day arrives. The sky turns black as the wizard completes his ritual. Reality itself begins to tear apart. Fire rains from the heavens. Within hours, civilization crumbles. You watch helplessly as the world ends in flame and darkness."
+            game_over: true
+            ending_id: apocalypse_by_inaction
+
+    # Rewards if player completes quest
+    rewards:
+      experience: 1000
+      gold: 500
+      reputation: 50
+      title: "Savior of the World"
+      sets_flags:
+        - wizard_defeated_by_player
+        - world_saved
+
+  - id: stop_plague_ship
+    title: "Quarantine the Plague Ship"
+    priority: critical
+    deadline_days: 2
+
+    description: "A plague-ridden ship is about to dock, threatening the entire port city"
+
+    valid_locations:
+      - dockside
+      - naval_fort
+      - governors_mansion
+
+    spawns_npc:
+      archetype: naval_officer
+      personality: urgent
+      dialogue_opener: "Captain! We have a crisis!"
+      quest_info: "A ship flying the yellow flag approaches. The crew is infected with deadly plague. If they dock, the entire city could be infected within days. We must burn the ship or force them away!"
+
+    consequences:
+      if_ignored_and_timer_expires:
+        multiverse_check:
+          enabled: true
+          success_chance: 30%
+
+          on_multiverse_success:
+            outcome: naval_commander_handles_it
+            narrative: "You hear cannon fire from the harbor. The naval commander took matters into his own hands, sinking the plague ship before it could dock. Thousands of lives saved... but he's now court-martialed for acting without authority."
+            sets_flags:
+              - plague_averted_by_navy
+              - commander_imprisoned
+
+          on_multiverse_failure:
+            outcome: city_plague
+            narrative: "The ship docks unopposed. Within a week, sickness spreads through the port. Bodies pile in the streets. The market closes. The tavern empties. Half the population dies screaming. The survivors flee, and the once-thriving port becomes a ghost town."
+            sets_flags:
+              - plague_outbreak
+              - port_city_destroyed
+            disables_locations:
+              - coastal_market
+              - dockside
+              - pirate_tavern
+            reputation_change: -50
+
+# HIGH PRIORITY QUESTS - Significant consequences
+high_priority_quests:
+  - id: find_treasure_map
+    title: "The Blood Pearl Treasure"
+    priority: high
+    deadline_days: 7
+
+    valid_locations:
+      - pirate_tavern
+      - coastal_market
+      - dockside
+      - smugglers_den
+
+    spawns_npc:
+      archetype: mysterious_stranger
+      personality: desperate
+      dialogue_opener: "I need someone I can trust... or at least someone skilled enough to survive."
+      quest_info: "I have three fragments of a map leading to the legendary Blood Pearl. But pirates are hunting me. If you help me, we split the treasure. If not... they'll torture the map's location out of me and claim it all."
+
+    consequences:
+      if_ignored_and_timer_expires:
+        multiverse_check:
+          enabled: true
+          success_chance: 60%
+
+          on_multiverse_success:
+            outcome: rival_pirates_find_treasure
+            narrative: "You hear rumors in the tavern: the mysterious stranger was caught by pirates. They have the Blood Pearl now, and their crew grows rich and powerful. You missed your chance."
+            sets_flags:
+              - pirates_have_blood_pearl
+              - treasure_lost
+            spawns_future_encounter:
+              archetype: wealthy_pirate_crew
+              now_hostile: true
+
+          on_multiverse_failure:
+            outcome: stranger_escapes
+            narrative: "The mysterious stranger managed to escape the pirates and fled to another island. The treasure remains hidden, waiting for someone brave enough to seek it."
+            sets_flags:
+              - stranger_escaped
+              - treasure_still_hidden
+
+  - id: rescue_governors_daughter
+    title: "Rescue the Governor's Daughter"
+    priority: high
+    deadline_days: 5
+
+    valid_locations:
+      - governors_mansion
+      - naval_fort
+      - pirate_tavern
+
+    spawns_npc:
+      archetype: governor
+      personality: desperate_father
+      dialogue_opener: "My daughter... they've taken my daughter!"
+      quest_info: "Pirates kidnapped my daughter Elizabeth. They demand 10,000 gold pieces ransom by week's end, or they'll sell her to slavers. I'll pay you half the ransom if you rescue her instead!"
+
+    consequences:
+      if_ignored_and_timer_expires:
+        multiverse_check:
+          enabled: true
+          success_chance: 50%
+
+          on_multiverse_success:
+            outcome: navy_rescues_daughter
+            narrative: "The Royal Navy launched a daring rescue mission. The governor's daughter is safe, though several sailors died in the assault. The governor is grateful to the navy, not to you."
+            sets_flags:
+              - daughter_rescued_by_navy
+              - governor_indifferent_to_player
+
+          on_multiverse_failure:
+            outcome: daughter_sold_to_slavers
+            narrative: "The ransom deadline passes. Weeping can be heard from the Governor's mansion. Elizabeth was sold to slavers and shipped to distant lands. The Governor is a broken man, and martial law is declared as he lashes out in grief."
+            sets_flags:
+              - daughter_enslaved
+              - governor_heartbroken
+              - martial_law_declared
+            reputation_change: -30
+
+# MEDIUM PRIORITY QUESTS - Local consequences
+medium_priority_quests:
+  - id: stop_tavern_protection_racket
+    title: "End the Protection Racket"
+    priority: medium
+    deadline_days: 10
+
+    valid_locations:
+      - pirate_tavern
+      - coastal_market
+
+    spawns_npc:
+      archetype: bartender
+      personality: worried
+      dialogue_opener: "I need to talk to someone who isn't afraid of those thugs..."
+      quest_info: "A gang is extorting every business on this street. 'Protection money' they call it. We pay or they burn us down. Someone needs to stand up to them before we're all broke."
+
+    consequences:
+      if_ignored_and_timer_expires:
+        outcome: businesses_bankrupted
+        narrative: "The protection racket continues unchecked. Several businesses close their doors, unable to pay the ever-increasing fees. The market becomes a sadder, emptier place."
+        sets_flags:
+          - protection_racket_wins
+          - market_declining
+        reduces_vendors:
+          coastal_market: 50%
+
+  - id: find_lost_child
+    title: "Find the Missing Child"
+    priority: medium
+    deadline_days: 2
+
+    valid_locations:
+      - residential_district
+      - coastal_market
+      - dockside
+
+    spawns_npc:
+      archetype: worried_parent
+      personality: frantic
+      dialogue_opener: "Please, have you seen my son?!"
+      quest_info: "My boy Tommy wandered off this morning. He's only 8 years old. Last seen near the docks. Please, help me find him before something terrible happens!"
+
+    consequences:
+      if_ignored_and_timer_expires:
+        multiverse_check:
+          enabled: true
+          success_chance: 70%
+
+          on_multiverse_success:
+            outcome: child_found_by_locals
+            narrative: "You hear the child was found by a fisherman, sleeping in a beached rowboat. Happy ending, no thanks to you."
+            sets_flags:
+              - child_found_by_others
+
+          on_multiverse_failure:
+            outcome: child_drowned
+            narrative: "Three days later, the child's body washes ashore. The parents are destroyed. The neighborhood mourns. You could have helped."
+            sets_flags:
+              - child_dead
+              - community_grief
+            reputation_change: -15
+
+# LOW PRIORITY QUESTS - Minimal consequences
+low_priority_quests:
+  - id: deliver_love_letter
+    title: "Deliver a Love Letter"
+    priority: low
+    deadline_days: 3
+
+    valid_locations:
+      - residential_district
+      - coastal_market
+
+    spawns_npc:
+      archetype: young_lover
+      personality: shy
+      dialogue_opener: "I... I need a favor from someone discreet."
+      quest_info: "I wrote a letter to the girl I love, but I'm too nervous to deliver it myself. Could you bring it to her? She works at the market."
+
+    consequences:
+      if_ignored_and_timer_expires:
+        outcome: missed_romance
+        narrative: "You later see the young man drowning his sorrows in the tavern. 'She married someone else,' he mutters. His undelivered letter gathers dust."
+        sets_flags:
+          - romance_failed
+
+# QUEST PROGRESSION CHAINS
+# Some quests unlock others or have branching consequences
+
+quest_chains:
+  blood_pearl_chain:
+    starts_with: find_treasure_map
+
+    if_player_completes:
+      unlocks: defend_treasure_from_pirates
+      narrative: "Word of your treasure spreads. Pirates want it."
+
+    if_player_ignores:
+      unlocks: rival_pirate_encounter
+      narrative: "The pirates who stole the map now hunt you for sport."
+
+  governor_relations_chain:
+    starts_with: rescue_governors_daughter
+
+    if_player_completes:
+      unlocks: governor_alliance_quest
+      reputation_bonus: 50
+      narrative: "The Governor owes you a great debt."
+
+    if_player_ignores:
+      unlocks: governor_antagonist_quest
+      reputation_penalty: 30
+      narrative: "The Governor will remember your inaction."
+
+# RANDOM ENCOUNTER QUESTS
+# These have no deadline but add flavor and choice
+
+random_encounters:
+  - id: beggar_asking_for_coin
+    trigger_locations: [coastal_market, residential_district, dockside]
+    spawn_chance: 30%
+
+    spawns_npc:
+      archetype: beggar
+      dialogue: "Spare a coin for an old sailor down on his luck?"
+
+    player_choices:
+      - give_gold:
+          cost: 10
+          karma_gain: 5
+          dialogue: "Bless you, friend. May the winds favor you."
+
+      - refuse:
+          karma_loss: 2
+          dialogue: "Miserly bastard..."
+
+  - id: merchant_selling_treasure_map
+    trigger_locations: [coastal_market, pirate_tavern]
+    spawn_chance: 15%
+
+    spawns_npc:
+      archetype: shady_merchant
+      dialogue: "Psst! I have a genuine treasure map. Only 100 gold pieces!"
+
+    player_choices:
+      - buy_map:
+          cost: 100
+          chance_real: 20%
+          chance_fake: 80%
+
+      - refuse:
+          dialogue: "Your loss, friend!"

@@ -1,0 +1,143 @@
+# Beach - Procedural Location Template
+# Sandy shores with waves, treasure, and danger
+
+template_type: location
+id: beach
+
+scene_structure:
+  type: coastal_area
+  setting: caribbean_beach
+  atmosphere:
+    - peaceful
+    - windy
+    - isolated
+    - dangerous
+    - pristine
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+    - night
+  weather:
+    - sunny
+    - overcast
+    - stormy
+  tide:
+    - low
+    - high
+
+npcs:
+  crowd:
+    count:
+      min: 0
+      max: 15
+    types:
+      - beachcomber
+      - fisherman
+      - castaway
+      - hermit
+      - smuggler
+
+  special_encounters:
+    - archetype: castaway
+      trigger: random
+      personality: desperate
+      has_story: true
+
+    - archetype: treasure_hunter
+      trigger: random
+      has_map: maybe
+      digging: true
+
+random_events:
+  - event_type: washed_up_cargo
+    chance: 30%
+    description: Cargo from a shipwreck has washed ashore
+    contains:
+      - valuable_goods
+      - waterlogged_items
+      - bodies
+    can_salvage: true
+
+  - event_type: message_in_bottle
+    chance: 15%
+    description: A bottle with a message floats ashore
+    contains:
+      - treasure_map
+      - distress_call
+      - love_letter
+      - warning
+
+  - event_type: shipwreck_visible
+    chance: 20%
+    description: A wrecked ship is visible offshore
+    can_investigate: true
+    danger: moderate
+
+  - event_type: dangerous_creature
+    chance: 10%
+    description: A dangerous sea creature approaches
+    creature_type:
+      - shark
+      - sea_serpent
+      - giant_crab
+    triggers_combat: maybe
+
+points_of_interest:
+  - type: shoreline
+    description: Sandy beach meeting the waves
+    can_walk: true
+    can_swim: true
+
+  - type: tide_pools
+    description: Pools left by receding tide
+    contains:
+      - small_fish
+      - shells
+      - crabs
+      - treasure
+
+  - type: dunes
+    description: Sand dunes with sea grass
+    can_hide: true
+    vantage_point: true
+
+  - type: cave_entrance
+    description: A cave opening in the rocks
+    requires: low_tide
+    danger_level: unknown
+
+  - type: shipwreck
+    description: Remains of a wrecked vessel
+    can_explore: true
+    may_contain:
+      - treasure
+      - supplies
+      - danger
+
+atmosphere_details:
+  sounds:
+    - crashing_waves
+    - seagulls
+    - wind
+    - palm_trees_rustling
+
+  smells:
+    - salt_air
+    - seaweed
+    - sand
+
+sub_scenes:
+  - trigger: explore_shipwreck
+    generates: shipwreck_exploration
+    danger: moderate
+
+  - trigger: dig_for_treasure
+    generates: treasure_hunt
+    success_chance: low
+
+  - trigger: swim_to_wreck
+    generates: underwater_exploration
+    skill_check:
+      type: athletics
+      dc: 12

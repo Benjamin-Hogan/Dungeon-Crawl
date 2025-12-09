@@ -1,0 +1,20 @@
+archetype: troubled_soul
+
+name_format: "{title} {first_name}"
+name_pools:
+  title: ["", "", "Brother", "Sister"]
+  first_name: [Michael, David, Sarah, Elizabeth, John, Mary]
+
+appearance:
+  age: {min: 20, max: 60}
+  build: [thin, average, frail]
+  distinctive_feature: [tearful_eyes, worried_face, wringing_hands, haunted_look]
+
+personality_traits:
+  primary: [desperate, repentant, fearful, guilt-ridden]
+  secondary: [honest, secretive, seeking_redemption]
+
+current_goal:
+  - type: seeking_confession
+    has_secret: true
+    burden: heavy

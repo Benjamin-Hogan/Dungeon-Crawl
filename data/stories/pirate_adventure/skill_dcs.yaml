@@ -1,0 +1,12 @@
+intimidation:
+  meet_mysterious_contact: 14
+  opening_tavern: 12
+investigation:
+  opening_tavern: 15
+  the_docks: 13
+perception:
+  opening_tavern: 15
+  the_docks: 13
+persuasion:
+  meet_mysterious_contact: 14
+  opening_tavern: 12

@@ -1,0 +1,18 @@
+# Core Dependencies
+Flask==3.0.0
+PyYAML==6.0.1
+
+# Database
+# SQLite is built into Python, no need to install
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Utility
+python-dotenv==1.0.0
+colorama==0.4.6  # For colored terminal output
+
+# Future: Optional dependencies for enhanced features
+# fastapi==0.104.1  # Alternative to Flask
+# uvicorn==0.24.0   # ASGI server for FastAPI

@@ -1,0 +1,21 @@
+archetype: building_owner
+
+name_format: "{title} {first_name} {surname}"
+name_pools:
+  title: ["", Master, Mistress]
+  first_name: [John, William, Mary, Elizabeth, Thomas, Sarah]
+  surname: [Smith, Brown, Miller, Taylor, Cooper]
+
+appearance:
+  age: {min: 30, max: 65}
+  build: [average, sturdy, portly]
+  distinctive_feature: [keys_at_belt, apron, ledger, official_looking]
+
+personality_traits:
+  primary: [helpful, suspicious, friendly, busy, grumpy]
+  secondary: [knowledgeable, local, established]
+
+current_goal:
+  - type: manage_property
+    knows_area: true
+    can_provide_information: true

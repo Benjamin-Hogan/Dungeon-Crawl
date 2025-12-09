@@ -1,0 +1,20 @@
+archetype: castaway
+
+name_format: "{first_name} {surname}"
+name_pools:
+  first_name: [Robinson, Alexander, Benjamin, Samuel]
+  surname: [Crusoe, Reed, Swift, Storm]
+
+appearance:
+  age: {min: 25, max: 55}
+  build: [emaciated, weathered, sun-burnt]
+  distinctive_feature: [ragged_clothes, wild_hair, sunburned, desperate_eyes]
+
+personality_traits:
+  primary: [desperate, relieved, traumatized, suspicious]
+  secondary: [storyteller, grateful, paranoid]
+
+current_goal:
+  - type: rescue
+    has_story: true
+    may_have_treasure_knowledge: true

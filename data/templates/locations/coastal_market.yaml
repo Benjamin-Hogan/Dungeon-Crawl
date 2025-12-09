@@ -1,0 +1,157 @@
+# Coastal Market - Procedural Location Template
+# Every time player visits, generates different vendors, NPCs, and events
+
+template_type: location
+id: coastal_market
+
+# Scene structure (random each time)
+scene_structure:
+  type: marketplace
+  setting: coastal_town
+  atmosphere:
+    - bustling
+    - quiet
+    - suspicious
+    - festive
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+  weather:
+    - sunny
+    - overcast
+    - rainy
+    - stormy
+
+# Vendor generation
+vendors:
+  count:
+    min: 8
+    max: 15
+
+  types:
+    - type: food_cart
+      weight: 30
+      sells:
+        - fruit
+        - fish
+        - bread
+        - meat
+
+    - type: merchant_stall
+      weight: 25
+      sells:
+        - weapons
+        - armor
+        - tools
+        - supplies
+
+    - type: exotic_goods
+      weight: 15
+      sells:
+        - spices
+        - silks
+        - rare_items
+        - maps
+
+    - type: information_broker
+      weight: 10
+      sells:
+        - rumors
+        - maps
+        - secrets
+
+    - type: black_market
+      weight: 5
+      requires_flag: has_underworld_contact
+      sells:
+        - stolen_goods
+        - contraband
+        - poisons
+
+# NPC generation
+npcs:
+  # Background crowd
+  crowd:
+    count:
+      min: 20
+      max: 40
+    types:
+      - sailor
+      - merchant
+      - guard
+      - thief
+      - beggar
+      - noble
+
+  # Special encounters (random each visit)
+  special_encounters:
+    - archetype: mysterious_stranger
+      trigger: random  # 30% chance
+      personality:
+        - nervous
+        - confident
+        - desperate
+        - cunning
+      goal:
+        - hire_crew
+        - sell_information
+        - warn_danger
+        - recruit_quest
+
+    - archetype: pickpocket
+      trigger: perception_check  # DC 15 to notice
+      personality: sneaky
+
+# Random events (different each visit)
+random_events:
+  - event_type: guard_inspection
+    chance: 15%
+    description: City guards are checking papers at the entrance
+    skill_check:
+      type: deception
+      dc: 12
+    on_failure: scene_guard_arrest
+
+  - event_type: street_performance
+    chance: 20%
+    description: A {performer_type} draws a crowd
+    performer_type:
+      - juggler
+      - musician
+      - storyteller
+      - sword_swallower
+    opportunity: pickpocket_crowd
+
+  - event_type: overheard_rumor
+    chance: 25%
+    description: You overhear sailors talking about {rumor_topic}
+    rumor_topic:
+      - treasure_map
+      - cursed_ship
+      - naval_blockade
+      - pirate_activity
+    sets_flag: rumor_{rumor_topic}
+
+  - event_type: brawl_breaks_out
+    chance: 10%
+    description: A fight erupts between drunk sailors
+    options:
+      - text: Break it up (Strength DC 14)
+      - text: Slip away in the chaos
+      - text: Join the brawl
+
+# Points of interest
+points_of_interest:
+  - type: bulletin_board
+    description: Local notices and wanted posters
+    can_find:
+      - bounty_quests
+      - job_postings
+      - wanted_posters
+
+  - type: fountain
+    description: Central meeting point
+    can_find:
+      - hidden_coins
+      - secret_message

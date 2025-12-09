@@ -1,0 +1,24 @@
+# Young Lover - Shy romantic seeking help with love letter
+# Quest NPC for romance sidequests
+
+archetype: young_lover
+
+name_format: "{first_name}"
+name_pools:
+  first_name: [Romeo, Juliet, Marcus, Lucia, Adrian, Isabella, Sebastian, Beatrice]
+
+appearance:
+  age: {min: 16, max: 25}
+  build: [slim, average, delicate]
+  distinctive_feature: [blushing_cheeks, nervous_fidgeting, worn_letter, hopeful_expression]
+
+personality_traits:
+  primary: [shy, romantic, nervous, hopeful]
+  secondary: [innocent, awkward, earnest]
+
+current_goal:
+  - type: win_heart_of_beloved
+    has: love_letter
+    lacks: courage_to_deliver
+    seeks: messenger
+    fears: rejection

@@ -1,0 +1,29 @@
+combat:
+  enemies:
+  - ac: 12
+    attack_bonus: 3
+    count: 3
+    damage: 1d6+1
+    hp: 15
+    name: Tavern Thug
+    weapon: Club
+  on_defeat: character_death
+  on_victory: fight_victory
+  victory_rewards:
+    gold: 30
+    item: mysterious_letter
+id: tavern_fight
+text: 'The figure''s eyes narrow dangerously.
+
+  "Wrong answer, {character.name}."
+
+
+  They signal to three thugs across the room.
+
+  Chairs scrape. Fists clench.
+
+
+  Roll initiative!
+
+  '
+title: Bar Brawl!

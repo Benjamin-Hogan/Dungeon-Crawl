@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiverse RPG - Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-layout">
+            <!-- Main story panel -->
+            <div class="story-panel">
+                <div id="scene-title" class="scene-title"></div>
+                <div id="scene-text" class="scene-text"></div>
+
+                <div id="options-container" class="options-container">
+                    <!-- Options will be populated here -->
+                </div>
+
+                <div class="input-area">
+                    <input type="text" id="player-input" placeholder="Type your action or choose from menu above...">
+                    <button onclick="submitAction()" class="btn btn-primary">SUBMIT</button>
+                </div>
+
+                <div id="message-log" class="message-log">
+                    <!-- Messages will appear here -->
+                </div>
+            </div>
+
+            <!-- Character sheet sidebar -->
+            <div class="character-panel">
+                <h2 id="char-name">CHARACTER</h2>
+                <div id="char-info">
+                    <p id="char-race-class"></p>
+                </div>
+
+                <div class="stats-display">
+                    <h3>VITALS</h3>
+                    <p>HP: <span id="char-hp">0</span>/<span id="char-max-hp">0</span></p>
+                    <p>AC: <span id="char-ac">0</span></p>
+                </div>
+
+                <div class="stats-display">
+                    <h3>STATS</h3>
+                    <div id="char-stats"></div>
+                </div>
+
+                <div class="stats-display">
+                    <h3>EQUIPMENT</h3>
+                    <div id="char-equipment"></div>
+                </div>
+
+                <div class="stats-display">
+                    <h3>GOLD</h3>
+                    <p id="char-gold">0</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>

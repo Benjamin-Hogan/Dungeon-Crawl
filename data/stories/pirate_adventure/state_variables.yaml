@@ -1,0 +1,6 @@
+flags:
+  has_map: Description for has_map
+  knows_temple: Description for knows_temple
+initial_state:
+  has_map: false
+  knows_temple: false

@@ -1,0 +1,15 @@
+id: character_death
+outcome: failure
+story_complete: true
+text: 'The world goes dark as you fall unconscious.
+
+
+  When you wake, you''re in a cell. The guards found you
+
+  and arrested you for brawling.
+
+
+  Your adventure ends here... for now.
+
+  '
+title: Defeat

@@ -1,0 +1,32 @@
+# Governor - Colonial Administrator NPC Archetype
+# Seat of power, makes decisions affecting entire region
+
+archetype: governor
+
+name_format: "Governor {first_name} {surname}"
+name_pools:
+  first_name: [Thomas, Robert, Charles, William, Edward, Henry, Richard]
+  surname: [Weatherby, Swann, Beckett, Harrison, Pembroke, Fitzwilliam]
+
+appearance:
+  age: {min: 45, max: 70}
+  build: [portly, distinguished, imposing, frail]
+  distinctive_feature: [powdered_wig, ornate_clothing, signet_ring, medals, stern_gaze, weak_constitution]
+
+personality_traits:
+  primary: [authoritative, corrupt, benevolent, pragmatic, ruthless]
+  secondary: [political_savvy, paranoid, ambitious, tired, idealistic]
+
+current_goal:
+  - type: maintain_power
+    has_authority: absolute
+    political_connections: extensive
+    wealth: considerable
+
+  - type: expand_influence
+    seeks: more_territory
+    methods: [diplomacy, force, bribery]
+
+  - type: personal_enrichment
+    corruption_level: [none, moderate, extreme]
+    takes_bribes: [yes, no]

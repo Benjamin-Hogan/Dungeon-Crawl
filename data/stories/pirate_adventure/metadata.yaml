@@ -1,0 +1,13 @@
+story:
+  id: pirate_adventure_01
+  title: The Curse of the Blood Pearl
+  genre: fantasy_swashbuckling
+  estimated_length: 45-60 minutes
+  trigger_conditions:
+    required_tags:
+    - pirate
+    - swashbuckler
+    - sailor
+    stat_minimums:
+      dexterity: 10
+      charisma: 8

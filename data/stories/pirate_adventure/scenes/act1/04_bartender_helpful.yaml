@@ -1,0 +1,22 @@
+id: bartender_helpful
+options:
+- goto: meet_mysterious_contact
+  id: approach_figure_after
+  text: Thanks for the tip. I'll talk to them.
+- goto: bartender_info
+  id: ask_more
+  text: What do you know about the job?
+text: 'The bartender leans in, speaking quietly.
+
+
+  "Looking for work? The hooded one in the corner has been
+
+  waiting for someone like you. Word of warning though -
+
+  last person who took their job never came back."
+
+
+  He slides you a drink on the house.
+
+  '
+title: A Friendly Bartender

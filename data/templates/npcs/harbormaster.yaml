@@ -1,0 +1,21 @@
+archetype: harbormaster
+
+name_format: "{title} {first_name} {surname}"
+name_pools:
+  title: [Captain, Master, Chief]
+  first_name: [Thomas, William, Edward, Charles]
+  surname: [Porter, Drake, Morgan, Wright]
+
+appearance:
+  age: {min: 40, max: 65}
+  build: [portly, sturdy, tall]
+  distinctive_feature: [official_hat, ledger_book, stern_expression, brass_buttons]
+
+personality_traits:
+  primary: [bureaucratic, strict, fair, corrupt]
+  secondary: [organized, demanding, experienced]
+
+current_goal:
+  - type: manage_port
+    controls: docking_permits
+    can_help_or_hinder: true

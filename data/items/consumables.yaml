@@ -1,0 +1,183 @@
+# Consumables
+# Defines consumable items with effects and values
+
+consumables:
+  # Healing Items
+  healing_potion:
+    name: "Healing Potion"
+    description: "A red liquid that restores vitality"
+    effect: "restore_2d4_hp"
+    value: 50
+
+  greater_healing_potion:
+    name: "Greater Healing Potion"
+    description: "A potent healing elixir"
+    effect: "restore_4d4_hp"
+    value: 150
+
+  healing_salve:
+    name: "Healing Salve"
+    description: "Medicinal ointment for wounds"
+    effect: "restore_1d6_hp"
+    value: 25
+
+  medkit:
+    name: "Medkit"
+    description: "Modern medical supplies"
+    effect: "restore_3d6_hp"
+    value: 100
+
+  nanoheal_injector:
+    name: "Nanoheal Injector"
+    description: "Nanobots repair tissue damage"
+    effect: "restore_5d8_hp"
+    value: 500
+
+  # Buff Items
+  strength_tonic:
+    name: "Strength Tonic"
+    description: "Temporarily increases physical power"
+    effect: "buff_strength_2_hours"
+    value: 75
+
+  speed_serum:
+    name: "Speed Serum"
+    description: "Enhances reflexes and movement"
+    effect: "buff_dexterity_2_hours"
+    value: 75
+
+  clarity_elixir:
+    name: "Clarity Elixir"
+    description: "Sharpens mental faculties"
+    effect: "buff_intelligence_2_hours"
+    value: 75
+
+  combat_stimulant:
+    name: "Combat Stimulant"
+    description: "Military-grade performance enhancer"
+    effect: "buff_attack_1_hour"
+    value: 100
+
+  adrenaline_shot:
+    name: "Adrenaline Shot"
+    description: "Instant energy and focus"
+    effect: "buff_initiative_combat"
+    value: 60
+
+  # Utility Items
+  antidote:
+    name: "Antidote"
+    description: "Neutralizes poison"
+    effect: "cure_poison"
+    value: 50
+
+  antitoxin:
+    name: "Antitoxin"
+    description: "Provides poison resistance"
+    effect: "resist_poison_1_hour"
+    value: 50
+
+  radiation_pill:
+    name: "Radiation Pill"
+    description: "Protects against radiation exposure"
+    effect: "resist_radiation_1_hour"
+    value: 75
+
+  stealth_smoke:
+    name: "Stealth Smoke"
+    description: "Creates concealing smoke cloud"
+    effect: "advantage_stealth_1_use"
+    value: 40
+
+  flash_bang:
+    name: "Flash Bang"
+    description: "Stuns enemies with light and sound"
+    effect: "stun_enemies_combat"
+    value: 80
+
+  # Food & Drink
+  rations:
+    name: "Rations"
+    description: "Preserved food for travel"
+    effect: "restore_1d4_hp"
+    value: 5
+
+  fine_meal:
+    name: "Fine Meal"
+    description: "Delicious, morale-boosting food"
+    effect: "buff_morale_rest"
+    value: 20
+
+  energy_bar:
+    name: "Energy Bar"
+    description: "High-calorie survival food"
+    effect: "restore_1d6_hp"
+    value: 10
+
+  coffee:
+    name: "Coffee"
+    description: "Strong, bitter stimulant"
+    effect: "advantage_perception_1_hour"
+    value: 5
+
+  whiskey:
+    name: "Whiskey"
+    description: "Strong spirits"
+    effect: "buff_charisma_social"
+    value: 15
+
+  # Special Items
+  lucky_charm:
+    name: "Lucky Charm"
+    description: "Single-use reroll of any die"
+    effect: "reroll_once"
+    value: 100
+
+  resurrection_serum:
+    name: "Resurrection Serum"
+    description: "Can revive from death (extremely rare)"
+    effect: "revive_from_death"
+    value: 5000
+
+  skill_chip:
+    name: "Skill Chip"
+    description: "Neural implant grants temporary skill"
+    effect: "temp_skill_proficiency"
+    value: 250
+
+  hacking_program:
+    name: "Hacking Program"
+    description: "Disposable ICE breaker"
+    effect: "advantage_hacking_1_use"
+    value: 150
+
+  cloaking_device:
+    name: "Cloaking Device"
+    description: "Temporary invisibility (1 minute)"
+    effect: "invisible_1_minute"
+    value: 1000
+
+  # Grenades/Explosives
+  grenade:
+    name: "Grenade"
+    description: "Explosive thrown weapon"
+    effect: "damage_3d6_area"
+    value: 100
+
+  emp_grenade:
+    name: "EMP Grenade"
+    description: "Disables electronics"
+    effect: "disable_tech_area"
+    value: 150
+
+  smoke_grenade:
+    name: "Smoke Grenade"
+    description: "Creates concealing smoke"
+    effect: "obscure_area"
+    value: 50
+
+  molotov:
+    name: "Molotov Cocktail"
+    description: "Improvised fire bomb"
+    effect: "fire_damage_2d6_area"
+    value: 25

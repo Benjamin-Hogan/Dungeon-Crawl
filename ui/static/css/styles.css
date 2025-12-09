@@ -1,0 +1,346 @@
+/* Multiverse RPG - Main Stylesheet */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #1a1a2e 0%, #0f0f1e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Title Screen */
+.title-screen {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.game-title {
+    font-size: 4rem;
+    color: #ff6b6b;
+    text-shadow: 0 0 20px rgba(255, 107, 107, 0.5);
+    margin-bottom: 20px;
+    letter-spacing: 0.1em;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #a0a0a0;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.title-box {
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #ff6b6b;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 600px;
+    box-shadow: 0 0 30px rgba(255, 107, 107, 0.3);
+}
+
+.title-box h2 {
+    color: #ff6b6b;
+    font-size: 1.2rem;
+}
+
+.title-box p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+/* Buttons */
+.menu-buttons {
+    margin-top: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    margin: 10px;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    text-decoration: none;
+    border: 2px solid;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+    background: transparent;
+}
+
+.btn-primary {
+    color: #ff6b6b;
+    border-color: #ff6b6b;
+}
+
+.btn-primary:hover {
+    background: #ff6b6b;
+    color: #1a1a2e;
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.5);
+}
+
+.btn-secondary {
+    color: #4ecdc4;
+    border-color: #4ecdc4;
+}
+
+.btn-secondary:hover {
+    background: #4ecdc4;
+    color: #1a1a2e;
+    box-shadow: 0 0 20px rgba(78, 205, 196, 0.5);
+}
+
+.btn-tertiary {
+    color: #ffe66d;
+    border-color: #ffe66d;
+}
+
+.btn-tertiary:hover {
+    background: #ffe66d;
+    color: #1a1a2e;
+}
+
+/* Character Creation */
+.character-creation {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    border: 2px solid #ff6b6b;
+}
+
+.character-creation h1 {
+    text-align: center;
+    color: #ff6b6b;
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #a0a0a0;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.form-section {
+    margin-bottom: 25px;
+}
+
+.form-section label {
+    display: block;
+    color: #4ecdc4;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-section input,
+.form-section select {
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #4ecdc4;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+}
+
+.form-section input:focus,
+.form-section select:focus {
+    outline: none;
+    border-color: #ff6b6b;
+    box-shadow: 0 0 10px rgba(255, 107, 107, 0.3);
+}
+
+.form-buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.char-sheet-preview {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 5px;
+    border: 2px solid #4ecdc4;
+}
+
+.char-sheet-preview h3 {
+    color: #ff6b6b;
+    font-size: 2rem;
+}
+
+.stats {
+    margin-top: 15px;
+}
+
+/* Game Window */
+.game-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.story-panel {
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #ff6b6b;
+    border-radius: 10px;
+    padding: 30px;
+    min-height: 600px;
+}
+
+.scene-title {
+    font-size: 1.8rem;
+    color: #ff6b6b;
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ff6b6b;
+    padding-bottom: 10px;
+}
+
+.scene-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    white-space: pre-wrap;
+}
+
+.options-container {
+    margin: 30px 0;
+}
+
+.option-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: rgba(78, 205, 196, 0.2);
+    border: 2px solid #4ecdc4;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: left;
+}
+
+.option-button:hover {
+    background: rgba(78, 205, 196, 0.4);
+    border-color: #ff6b6b;
+    transform: translateX(5px);
+}
+
+.input-area {
+    margin: 30px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #4ecdc4;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+}
+
+.message-log {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-size: 0.9rem;
+    color: #a0a0a0;
+}
+
+/* Character Panel */
+.character-panel {
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #4ecdc4;
+    border-radius: 10px;
+    padding: 20px;
+    height: fit-content;
+}
+
+.character-panel h2 {
+    color: #4ecdc4;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #4ecdc4;
+    padding-bottom: 10px;
+}
+
+.stats-display {
+    margin: 20px 0;
+}
+
+.stats-display h3 {
+    color: #ffe66d;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.stats-display p {
+    margin: 5px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .game-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .game-title {
+        font-size: 2.5rem;
+    }
+
+    .character-panel {
+        order: -1;
+    }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4ecdc4;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff6b6b;
+}

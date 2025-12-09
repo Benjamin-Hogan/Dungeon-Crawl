@@ -1,0 +1,25 @@
+# Worried Parent - Frantic parent seeking lost child
+# Quest NPC for missing child quests
+
+archetype: worried_parent
+
+name_format: "{title} {first_name} {surname}"
+name_pools:
+  title: ["", Goodwife, Goodman, Mistress, Master]
+  first_name: [Margaret, John, Elizabeth, Thomas, Sarah, William]
+  surname: [Cooper, Miller, Baker, Fisher, Carpenter]
+
+appearance:
+  age: {min: 25, max: 45}
+  build: [average, thin, sturdy]
+  distinctive_feature: [tear_stained_face, disheveled_appearance, desperate_eyes]
+
+personality_traits:
+  primary: [frantic, desperate, pleading, heartbroken]
+  secondary: [loving_parent, willing_to_pay, time_running_out]
+
+current_goal:
+  - type: find_lost_child
+    urgency: critical
+    will_pay: everything_they_have
+    emotional_state: breaking_down

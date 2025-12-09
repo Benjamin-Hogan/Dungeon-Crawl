@@ -1,0 +1,255 @@
+# Temple - Procedural Location Template
+# Religious sanctuaries with priests, prayers, and divine mysteries
+
+template_type: location
+id: temple
+
+scene_structure:
+  type: religious_building
+  setting: caribbean_temple
+  atmosphere:
+    - peaceful
+    - solemn
+    - mysterious
+    - tense
+    - abandoned
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+  weather:
+    - sunny
+    - overcast
+    - rainy
+  condition:
+    - well_maintained
+    - weathered
+    - crumbling
+
+npcs:
+  # Priest/clergy (usually present)
+  clergy:
+    count:
+      min: 1
+      max: 3
+    archetypes:
+      - priest
+      - monk
+      - nun
+    personality:
+      - pious
+      - welcoming
+      - stern
+      - secretive
+      - troubled
+    offers:
+      - blessings
+      - confessions
+      - guidance
+      - healing
+
+  # Congregation
+  crowd:
+    count:
+      min: 0
+      max: 30
+    types:
+      - worshipper
+      - pilgrim
+      - penitent
+      - beggar
+      - seeker
+    time_dependent: true  # More during services
+
+  # Special encounters
+  special_encounters:
+    - archetype: troubled_soul
+      trigger: random  # 30% chance
+      seeking: confession
+      has_secret: true
+
+    - archetype: wounded_refugee
+      trigger: random  # 20% chance
+      seeking: sanctuary
+      pursued_by: authorities
+
+    - archetype: zealot
+      trigger: random  # 15% chance
+      preaching: doom
+      disturbing: true
+
+random_events:
+  - event_type: prayer_service
+    chance: 25%
+    description: A prayer service is underway
+    can_participate: true
+    benefit: blessing_received
+    duration: medium
+
+  - event_type: miracle_claim
+    chance: 10%
+    description: Someone claims to have witnessed a miracle
+    investigation_opportunity: true
+    skill_check:
+      type: insight
+      dc: 14
+      on_success: determine_truth
+
+  - event_type: dark_omen
+    chance: 15%
+    description: Strange shadows flicker across the altar
+    unsettling: true
+    foreshadows: danger
+
+  - event_type: donation_collection
+    chance: 20%
+    description: Clergy are collecting donations for the poor
+    can_donate: true
+    reputation_gain: true
+    amounts:
+      - 1
+      - 5
+      - 10
+      - 50
+
+  - event_type: confession_booth
+    chance: 30%
+    description: A confession booth is available
+    can_confess: true
+    priest_advice: true
+    may_reveal: quest_clue
+
+points_of_interest:
+  - type: altar
+    description: The main altar with religious symbols
+    can_pray: true
+    can_make_offering: true
+    blessing_available: true
+    blessing_cost: 10
+
+  - type: confessional
+    description: A private confessional booth
+    privacy: true
+    priest_available: sometimes
+    can_learn_secrets: true
+
+  - type: donation_box
+    description: A box for charitable donations
+    accepts: gold
+    reputation_effect: true
+
+  - type: religious_texts
+    description: Ancient scrolls and holy books
+    can_read: true
+    may_contain:
+      - historical_lore
+      - quest_clues
+      - prophecies
+      - warnings
+
+  - type: candle_shrine
+    description: Rows of lit candles for the departed
+    can_light_candle: true
+    cost: 1
+    memorial: true
+
+  - type: crypt_entrance
+    description: Stairs leading down to the crypt
+    requires: priest_permission
+    contains:
+      - tombs
+      - secrets
+      - treasure
+      - danger
+
+vendors:
+  count:
+    min: 0
+    max: 2
+  types:
+    - type: religious_items_vendor
+      weight: 60
+      sells:
+        - holy_water
+        - blessed_medallion
+        - prayer_beads
+        - religious_text
+      prices:
+        holy_water: 10
+        blessed_medallion: 25
+        prayer_beads: 5
+
+    - type: healer
+      weight: 40
+      sells:
+        - healing_potion
+        - antidote
+        - cure_disease
+      prices:
+        healing_potion: 50
+        antidote: 30
+
+consumables:
+  - item: holy_water
+    price: 10
+    effect: undead_protection
+    duration: 1_hour
+
+  - item: blessed_bread
+    price: 1
+    effect: minor_health_restore
+    symbolic: true
+
+atmosphere_details:
+  sounds:
+    peaceful:
+      - quiet prayers
+      - hymn singing
+      - bell tolling
+      - rustling robes
+    solemn:
+      - echoing footsteps
+      - whispered chants
+      - silence
+    mysterious:
+      - distant whispers
+      - creaking wood
+      - wind through cracks
+
+  smells:
+    - incense
+    - candle wax
+    - old wood
+    - flowers
+    - dust
+
+  lighting:
+    - candles
+    - stained_glass_filtered
+    - dim
+    - ethereal
+
+sub_scenes:
+  - trigger: talk_to_priest
+    generates: religious_conversation
+    topics:
+      - blessings
+      - confession
+      - local_history
+      - divine_guidance
+      - quest_advice
+
+  - trigger: pray_at_altar
+    generates: prayer_scene
+    benefit: blessing
+    may_trigger: divine_vision
+
+  - trigger: explore_crypt
+    generates: crypt_exploration
+    requires: permission
+    danger_level: medium
+
+  - trigger: attend_service
+    generates: religious_service
+    time_required: medium
+    benefit: community_bond

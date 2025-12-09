@@ -1,0 +1,19 @@
+archetype: drunk_sailor
+
+name_format: "{first_name}"
+name_pools:
+  first_name: [Salty Pete, One-Eye Jim, Barnacle Bob, Mad Jack, Rusty Dan]
+
+appearance:
+  age: {min: 25, max: 55}
+  build: [weathered, stocky, thin, muscular]
+  distinctive_feature: [red_nose, swaying, slurred_speech, stained_clothes]
+
+personality_traits:
+  primary: [belligerent, friendly, sad, boisterous, angry]
+  secondary: [storyteller, aggressive, emotional, confused]
+
+current_goal:
+  - type: drinking
+    will_fight: maybe
+    tells_stories: true

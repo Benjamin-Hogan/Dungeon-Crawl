@@ -1,0 +1,255 @@
+# Character Backgrounds
+# Defines character backgrounds with story tags and starting equipment
+
+backgrounds:
+  pirate:
+    name: "Pirate"
+    description: "Sailed the seven seas, lived by your own code"
+
+    skill_proficiencies:
+      - "athletics"
+      - "perception"
+
+    starting_equipment:
+      - "rope"
+      - "lucky_coin"
+
+    story_tags:
+      - "pirate"
+      - "sailor"
+      - "criminal"
+
+    special_feature:
+      name: "Sea Legs"
+      description: "Advantage on checks aboard ships"
+
+  soldier:
+    name: "Soldier"
+    description: "Trained in military discipline and combat"
+
+    skill_proficiencies:
+      - "athletics"
+      - "intimidation"
+
+    starting_equipment:
+      - "military_insignia"
+      - "dice_set"
+
+    story_tags:
+      - "soldier"
+      - "military"
+      - "warrior"
+
+    special_feature:
+      name: "Military Rank"
+      description: "Can requisition basic equipment"
+
+  criminal:
+    name: "Criminal"
+    description: "Life outside the law, skilled in theft and deception"
+
+    skill_proficiencies:
+      - "stealth"
+      - "deception"
+
+    starting_equipment:
+      - "crowbar"
+      - "dark_cloak"
+
+    story_tags:
+      - "criminal"
+      - "thief"
+      - "outlaw"
+
+    special_feature:
+      name: "Criminal Contact"
+      description: "Know underground networks in cities"
+
+  hacker:
+    name: "Hacker"
+    description: "Lived in the digital underground"
+
+    skill_proficiencies:
+      - "technology"
+      - "stealth"
+
+    starting_equipment:
+      - "encrypted_drive"
+      - "fake_id"
+
+    story_tags:
+      - "hacker"
+      - "criminal"
+      - "tech_savvy"
+
+    special_feature:
+      name: "Dark Web Contacts"
+      description: "Can acquire illegal tech"
+
+  scholar:
+    name: "Scholar"
+    description: "Dedicated to learning and research"
+
+    skill_proficiencies:
+      - "history"
+      - "investigation"
+
+    starting_equipment:
+      - "books"
+      - "research_notes"
+
+    story_tags:
+      - "scholar"
+      - "academic"
+      - "researcher"
+
+    special_feature:
+      name: "Researcher"
+      description: "Can find information in libraries"
+
+  noble:
+    name: "Noble"
+    description: "Born to wealth and privilege"
+
+    skill_proficiencies:
+      - "persuasion"
+      - "history"
+
+    starting_equipment:
+      - "fine_clothes"
+      - "signet_ring"
+
+    story_tags:
+      - "noble"
+      - "aristocrat"
+      - "wealthy"
+
+    special_feature:
+      name: "Position of Privilege"
+      description: "Welcome in high society"
+
+  survivalist:
+    name: "Survivalist"
+    description: "Thrived in harsh wilderness"
+
+    skill_proficiencies:
+      - "survival"
+      - "nature"
+
+    starting_equipment:
+      - "hunting_trap"
+      - "bedroll"
+
+    story_tags:
+      - "survivalist"
+      - "wilderness"
+      - "hunter"
+
+    special_feature:
+      name: "Wanderer"
+      description: "Can find food and shelter in wild"
+
+  scavenger:
+    name: "Scavenger"
+    description: "Survived by finding value in ruins"
+
+    skill_proficiencies:
+      - "investigation"
+      - "survival"
+
+    starting_equipment:
+      - "scrap_metal"
+      - "tool_kit"
+
+    story_tags:
+      - "scavenger"
+      - "wasteland"
+      - "survivor"
+
+    special_feature:
+      name: "Scrounger"
+      description: "Can find useful items in ruins"
+
+  smuggler:
+    name: "Smuggler"
+    description: "Expert at moving illegal goods"
+
+    skill_proficiencies:
+      - "deception"
+      - "sleight_of_hand"
+
+    starting_equipment:
+      - "hidden_compartment"
+      - "contact_list"
+
+    story_tags:
+      - "smuggler"
+      - "criminal"
+      - "pilot"
+
+    special_feature:
+      name: "Black Market Connections"
+      description: "Can buy and sell contraband"
+
+  investigator:
+    name: "Investigator"
+    description: "Solved cases and uncovered truths"
+
+    skill_proficiencies:
+      - "investigation"
+      - "insight"
+
+    starting_equipment:
+      - "magnifying_glass"
+      - "case_files"
+
+    story_tags:
+      - "investigator"
+      - "detective"
+      - "lawman"
+
+    special_feature:
+      name: "Detective's Intuition"
+      description: "Can piece together clues"
+
+  outlaw:
+    name: "Outlaw"
+    description: "Wanted by the law, lived on the run"
+
+    skill_proficiencies:
+      - "stealth"
+      - "survival"
+
+    starting_equipment:
+      - "wanted_poster"
+      - "disguise_kit"
+
+    story_tags:
+      - "outlaw"
+      - "criminal"
+      - "fugitive"
+
+    special_feature:
+      name: "Always on the Run"
+      description: "Expert at evading pursuit"
+
+  street_rat:
+    name: "Street Rat"
+    description: "Grew up on dangerous city streets"
+
+    skill_proficiencies:
+      - "stealth"
+      - "sleight_of_hand"
+
+    starting_equipment:
+      - "lockpicks"
+      - "street_map"
+
+    story_tags:
+      - "street_rat"
+      - "urban"
+      - "criminal"
+
+    special_feature:
+      name: "City Secrets"
+      description: "Know hidden paths in cities"

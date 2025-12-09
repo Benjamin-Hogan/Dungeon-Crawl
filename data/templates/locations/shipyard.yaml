@@ -1,0 +1,63 @@
+# Shipyard - Procedural Location Template
+# Ship construction and repair facility
+
+template_type: location
+id: shipyard
+
+scene_structure:
+  type: industrial
+  setting: ship_construction
+  atmosphere:
+    - busy
+    - industrial
+    - noisy
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+
+npcs:
+  crowd:
+    count:
+      min: 15
+      max: 40
+    types:
+      - carpenter
+      - shipwright
+      - laborer
+      - foreman
+
+random_events:
+  - event_type: ship_launch
+    chance: 15%
+    description: A new ship is being launched
+    celebration: true
+
+points_of_interest:
+  - type: dry_dock
+    description: Ships under construction
+    can_inspect: true
+
+  - type: lumber_yard
+    description: Stored wood and materials
+    flammable: true
+
+atmosphere_details:
+  sounds:
+    - hammering
+    - sawing
+    - shouting
+
+  smells:
+    - sawdust
+    - tar
+    - rope
+
+sub_scenes:
+  - trigger: commission_ship
+    generates: ship_purchase
+    cost: very_high
+
+  - trigger: hire_shipwright
+    generates: repair_negotiation
+    cost: moderate

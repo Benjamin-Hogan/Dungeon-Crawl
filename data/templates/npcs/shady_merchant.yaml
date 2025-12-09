@@ -1,0 +1,26 @@
+# Shady Merchant - Untrustworthy seller of dubious goods
+# Random encounter NPC
+
+archetype: shady_merchant
+
+name_format: "{first_name} the {descriptor}"
+name_pools:
+  first_name: [Silas, Rufus, Mortimer, Gideon, Ezra]
+  descriptor: [Sly, Quick, Smooth, Silver-Tongue, Shifty]
+
+appearance:
+  age: {min: 30, max: 60}
+  build: [thin, wiry, average]
+  distinctive_feature: [oily_smile, twitchy_eyes, mysterious_satchel, fake_jewelry]
+
+personality_traits:
+  primary: [untrustworthy, opportunistic, smooth_talker, conniving]
+  secondary: [sells_fakes, exaggerates, persuasive]
+
+current_goal:
+  - type: make_quick_profit
+    sells: fake_treasure_maps
+    sells: stolen_goods
+    sells: cursed_items
+    price: overpriced
+    claims: genuine_articles

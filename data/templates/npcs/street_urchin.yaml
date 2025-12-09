@@ -1,0 +1,20 @@
+archetype: street_urchin
+
+name_format: "{nickname}"
+name_pools:
+  nickname: [Dodger, Skip, Rat, Quick, Fingers, Shadow, Mouse, Scamp]
+
+appearance:
+  age: {min: 8, max: 16}
+  build: [small, thin, quick, scrawny]
+  distinctive_feature: [dirty_face, ragged_clothes, quick_feet, sharp_eyes]
+
+personality_traits:
+  primary: [clever, quick, streetwise, opportunistic]
+  secondary: [helpful, thieving, knows_shortcuts]
+
+current_goal:
+  - type: survival
+    knows_streets: true
+    can_guide: true
+    may_pickpocket: true

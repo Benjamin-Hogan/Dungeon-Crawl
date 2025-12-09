@@ -1,0 +1,35 @@
+# Corrupt Official - Bribe-taking Bureaucrat NPC Archetype
+# Government official who abuses position for personal gain
+
+archetype: corrupt_official
+
+name_format: "{title} {first_name} {surname}"
+name_pools:
+  title: [Clerk, Magistrate, Inspector, Commissioner, ""]
+  first_name: [Edwin, Reginald, Horace, Percy, Mortimer, Cornelius]
+  surname: [Grimes, Pinch, Sneed, Wormwood, Crooke, Skinner]
+
+appearance:
+  age: {min: 30, max: 60}
+  build: [thin, portly, weaselly, average]
+  distinctive_feature: [shifty_eyes, expensive_jewelry, ink_stained_hands, nervous_twitch, greasy_hair]
+
+personality_traits:
+  primary: [greedy, cowardly, cunning, paranoid, opportunistic]
+  secondary: [nervous, obsequious, vindictive, self_important]
+
+current_goal:
+  - type: personal_enrichment
+    takes_bribes: true
+    asks_for_payment: discreetly
+    price_range: {min: 50, max: 500}
+
+  - type: avoid_detection
+    fears: being_caught
+    covers_tracks: true
+    has_connections: moderate
+
+  - type: gather_information
+    knows_secrets: true
+    sells_information: yes
+    blackmails: occasionally
