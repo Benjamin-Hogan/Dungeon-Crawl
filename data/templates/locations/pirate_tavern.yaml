@@ -1,0 +1,286 @@
+# Pirate Tavern - Procedural Location Template
+# Rowdy bars filled with sailors, rum, and danger
+
+template_type: location
+id: pirate_tavern
+
+scene_structure:
+  type: tavern
+  setting: pirate_establishment
+  atmosphere:
+    - rowdy
+    - quiet
+    - tense
+    - festive
+    - dangerous
+    - welcoming
+  time_of_day:
+    - afternoon
+    - evening
+    - night
+  weather:
+    - doesn't matter  # Indoor location
+  occupancy:
+    - packed
+    - moderate
+    - sparse
+    - empty
+
+# NPCs in tavern
+npcs:
+  # Bartender (always present)
+  bartender:
+    archetype: bartender
+    personality:
+      - gruff
+      - friendly
+      - suspicious
+      - talkative
+      - secretive
+    knows_rumors: true
+
+  # Patron crowd
+  crowd:
+    count:
+      min: 5
+      max: 40
+    types:
+      - sailor
+      - pirate
+      - merchant
+      - thief
+      - gambler
+      - drunk
+      - naval_deserter
+
+  # Special encounters
+  special_encounters:
+    - archetype: ship_captain
+      trigger: random  # 40% chance
+      location: corner_table
+      drinking: true
+
+    - archetype: mysterious_stranger
+      trigger: random  # 30% chance
+      location: shadowy_corner
+      wants_privacy: true
+
+    - archetype: drunk_sailor
+      trigger: random  # 50% chance
+      personality: belligerent
+      will_fight: true
+
+    - archetype: card_shark
+      trigger: random  # 20% chance
+      running_game: poker
+      cheating: maybe
+
+# Random events
+random_events:
+  - event_type: bar_brawl
+    chance: 25%
+    description: A fight breaks out between drunk sailors
+    triggers_combat: true
+    participants:
+      min: 4
+      max: 10
+    can_join: true
+    can_avoid: true
+    skill_check:
+      - type: acrobatics
+        dc: 12
+        result: dodge_through_chaos
+      - type: intimidation
+        dc: 15
+        result: stop_the_fight
+
+  - event_type: gambling_game
+    chance: 30%
+    description: A high-stakes card game is underway
+    game_type:
+      - poker
+      - dice
+      - liar_dice
+    buy_in:
+      min: 10
+      max: 100
+    max_winnings:
+      min: 50
+      max: 500
+    skill_check:
+      type: deception
+      dc: 14
+      on_success: win_pot
+      on_failure: lose_buy_in
+
+  - event_type: sea_shanty
+    chance: 20%
+    description: Sailors break into a rousing sea shanty
+    atmosphere_boost: morale_increase
+    can_join_singing: true
+
+  - event_type: navy_raid
+    chance: 10%
+    description: Naval officers burst in looking for deserters
+    creates_tension: true
+    skill_check:
+      type: stealth
+      dc: 13
+      on_failure: questioned_by_officers
+
+  - event_type: overheard_conversation
+    chance: 35%
+    description: You overhear sailors discussing {rumor_topic}
+    rumor_topic:
+      - treasure_location
+      - cursed_ship_sighting
+      - naval_patrol_routes
+      - pirate_haven
+      - merchant_convoy
+      - storm_warning
+    sets_flag: rumor_{rumor_topic}
+
+# Points of interest
+points_of_interest:
+  - type: bar
+    description: The main bar where drinks are served
+    bartender_present: true
+    can_order:
+      - rum
+      - ale
+      - wine
+      - water
+      - grog
+    prices:
+      cheap_drink: 2
+      quality_drink: 5
+
+  - type: fireplace
+    description: A crackling fireplace in the corner
+    warmth: true
+    gathering_spot: true
+
+  - type: dartboard
+    description: A dartboard on the wall
+    minigame: darts
+    wager_available: true
+
+  - type: notice_board
+    description: A board with job postings and wanted posters
+    can_find:
+      - bounty_quests
+      - crew_recruitment
+      - cargo_jobs
+      - rumors
+
+  - type: back_room
+    description: A private room in the back
+    requires:
+      - bribe_bartender
+      - know_secret_password
+    contains:
+      - smuggler_meeting
+      - illegal_goods
+      - secret_deals
+
+# Vendors/Services
+vendors:
+  count:
+    min: 1
+    max: 3
+  types:
+    - type: information_broker
+      weight: 40
+      sells:
+        - rumors
+        - maps
+        - secrets
+        - contacts
+      prices:
+        common_rumor: 5
+        valuable_info: 50
+        map_fragment: 100
+
+    - type: fence
+      weight: 30
+      sells:
+        - stolen_goods
+        - contraband
+        - forged_papers
+      shady: true
+
+    - type: recruiter
+      weight: 20
+      sells:
+        - crew_positions
+        - mercenary_jobs
+        - smuggling_runs
+
+# Consumables available
+consumables:
+  - item: rum
+    price: 2
+    effect: courage_boost
+    side_effect: impaired_judgment
+
+  - item: ale
+    price: 1
+    effect: minor_health_restore
+
+  - item: hearty_meal
+    price: 5
+    effect: health_restore
+    removes: hungry
+
+# Atmosphere details
+atmosphere_details:
+  sounds:
+    rowdy:
+      - loud laughter
+      - clinking mugs
+      - shouting
+      - breaking glass
+    quiet:
+      - hushed conversations
+      - creaking floorboards
+      - crackling fire
+    tense:
+      - nervous whispers
+      - watchful silence
+      - hands on weapons
+    festive:
+      - singing
+      - music
+      - dancing
+      - celebration
+
+  smells:
+    - rum
+    - sweat
+    - salt air
+    - pipe smoke
+    - stale beer
+    - cooking food
+
+# Sub-scenes (interactions within tavern)
+sub_scenes:
+  - trigger: talk_to_bartender
+    generates: bartender_conversation
+    topics:
+      - rumors
+      - rooms_for_rent
+      - local_trouble
+      - best_drink
+
+  - trigger: join_card_game
+    generates: gambling_scene
+    risk_level: medium
+
+  - trigger: start_fight
+    generates: tavern_brawl_combat
+    consequences: banned_from_tavern
+
+  - trigger: rent_room
+    generates: rest_scene
+    cost: 10
+    benefit: full_health_restore

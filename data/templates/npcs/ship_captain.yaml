@@ -1,0 +1,209 @@
+# Ship Captain - NPC Archetype Template
+# Generates unique captains with different names, personalities, goals
+
+archetype: ship_captain
+
+# Name generation
+name_format: "{title} {first_name} {surname}"
+name_pools:
+  title:
+    - Captain
+    - Commodore
+    - Admiral
+    - ""
+    - ""  # 40% chance of no title
+  first_name:
+    - James
+    - William
+    - Anne
+    - Mary
+    - Edward
+    - Jack
+    - Elizabeth
+    - Thomas
+    - Charles
+    - Grace
+  surname:
+    - Blackwell
+    - Redhook
+    - Morgan
+    - Kidd
+    - Bonny
+    - Teach
+    - Rackham
+    - Flint
+    - Silver
+    - Drake
+
+# Physical appearance
+appearance:
+  age:
+    min: 35
+    max: 65
+  build:
+    - muscular
+    - lean
+    - stocky
+    - weathered
+  distinctive_feature:
+    - scar across face
+    - missing eye with eyepatch
+    - gold teeth
+    - elaborate tattoos
+    - weathered hands
+    - commanding presence
+    - hook for hand
+    - tricorn hat
+    - long coat
+
+# Personality generation
+personality_traits:
+  primary:
+    - gruff
+    - friendly
+    - suspicious
+    - greedy
+    - honorable
+    - cunning
+    - brutal
+    - merciful
+
+  secondary:
+    - impatient
+    - storyteller
+    - pragmatic
+    - superstitious
+    - ruthless
+    - fair
+    - paranoid
+    - jovial
+
+  quirks:
+    - constantly checks pocket watch
+    - speaks in sea metaphors
+    - superstitious about omens
+    - has pet parrot
+    - has pet monkey
+    - drinks constantly
+    - quotes famous pirates
+    - hums sea shanties
+    - chews tobacco
+    - gambles compulsively
+
+# Current goal/motivation
+current_goal:
+  - type: seeking_crew
+    urgency: high
+    offers:
+      gold:
+        min: 100
+        max: 500
+      treasure_share: 10%
+    needs:
+      sailors: 5
+      skilled_positions:
+        - navigator
+        - gunner
+        - cook
+
+  - type: hiding_from_navy
+    urgency: high
+    needs:
+      - disguise
+      - false_papers
+      - safe_harbor
+    willing_to_pay:
+      gold:
+        min: 200
+        max: 800
+
+  - type: seeking_revenge
+    urgency: medium
+    target:
+      npc_archetype: rival_captain
+    willing_to_pay:
+      gold:
+        min: 500
+        max: 2000
+
+  - type: treasure_hunt
+    urgency: medium
+    needs:
+      - crew
+      - supplies
+      - map_fragment
+    offers:
+      treasure_share: 15%
+
+  - type: fleeing_curse
+    urgency: high
+    needs:
+      - priest
+      - rare_artifact
+      - curse_breaker
+    desperate: true
+
+# Dialogue style (templates)
+dialogue_style:
+  greeting:
+    gruff: "What do ye want? Make it quick."
+    friendly: "Ahoy there! What brings ye to these parts?"
+    suspicious: "*eyes you warily* State your business."
+    greedy: "Got coin? Then we can talk."
+    honorable: "Fair winds to ye. How may I help?"
+    cunning: "*sizes you up* Interesting. Very interesting..."
+
+  quest_offer:
+    template: "I need {needs.sailors} able bodies for a voyage. It's dangerous work, but pays {offers.gold} gold. Interested?"
+
+  rejection:
+    - "Ye don't have what I need."
+    - "Come back when ye're more experienced."
+    - "I don't trust the look of ye."
+    - "Find me when ye've proven yerself."
+
+  acceptance:
+    - "Welcome aboard!"
+    - "Ye'll do. Meet at the docks at dawn."
+    - "Glad to have ye, {character.class}."
+    - "This'll be the start of something grand!"
+
+# Relationships & reputation
+relationships:
+  allied_with:
+    - smugglers
+    - pirates
+    - tavern_keepers
+  hostile_to:
+    - navy
+    - rival_captains
+    - authorities
+  neutral_to:
+    - merchants
+    - locals
+    - fishermen
+
+  trust_check:
+    initial_trust:
+      min: 20
+      max: 60
+    influenced_by:
+      - character.charisma
+      - character.reputation
+      - previous_encounters
+      - mutual_enemies
+
+# Starting inventory
+starting_inventory:
+  always_carries:
+    - cutlass
+    - flintlock_pistol
+    - spyglass
+    - captain_hat
+
+  random_items:
+    - treasure_map_fragment
+    - wanted_poster
+    - letters_of_marque
+    - strange_compass
+    - bottle_of_rum

@@ -1,0 +1,20 @@
+archetype: local_gossip
+
+name_format: "{title} {first_name}"
+name_pools:
+  title: ["", Mistress, Dame, Goodwife]
+  first_name: [Martha, Agnes, Beatrice, Constance, Dorothy]
+
+appearance:
+  age: {min: 35, max: 70}
+  build: [stout, thin, average]
+  distinctive_feature: [wagging_tongue, knowing_look, busy_hands, sharp_eyes]
+
+personality_traits:
+  primary: [talkative, nosy, helpful, judgmental]
+  secondary: [knows_everything, loves_drama, well_connected]
+
+current_goal:
+  - type: spreading_news
+    knows_all_local_events: true
+    shares_information: freely

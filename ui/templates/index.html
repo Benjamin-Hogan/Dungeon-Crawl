@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiverse RPG</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="title-screen">
+            <h1 class="game-title">MULTIVERSE RPG</h1>
+            <p class="tagline">Every choice echoes across infinite realities</p>
+
+            <div class="title-box">
+                <h2>═══════════════════════════</h2>
+                <p>This is your first adventure.</p>
+                <p>Each choice you make will ripple</p>
+                <p>across infinite realities...</p>
+                <h2>═══════════════════════════</h2>
+            </div>
+
+            <div class="menu-buttons">
+                <a href="/character/create" class="btn btn-primary">BEGIN NEW ADVENTURE</a>
+                <a href="/multiverse/stats" class="btn btn-secondary">VIEW MULTIVERSE</a>
+                <button class="btn btn-tertiary" onclick="testSystems()">TEST SYSTEMS</button>
+            </div>
+
+            <div id="test-results" style="display:none; margin-top: 20px; padding: 20px; background: rgba(0,0,0,0.5); border-radius: 5px;">
+                <h3>System Test Results</h3>
+                <pre id="test-output"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function testSystems() {
+            const resultsDiv = document.getElementById('test-results');
+            const outputPre = document.getElementById('test-output');
+
+            resultsDiv.style.display = 'block';
+            outputPre.textContent = 'Testing systems...';
+
+            try {
+                const response = await fetch('/test');
+                const data = await response.json();
+                outputPre.textContent = JSON.stringify(data, null, 2);
+            } catch (error) {
+                outputPre.textContent = 'Error: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>

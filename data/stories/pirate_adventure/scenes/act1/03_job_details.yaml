@@ -1,0 +1,39 @@
+id: job_details
+options:
+- goto: learn_about_curse
+  id: ask_about_curse
+  text: What exactly is this curse?
+- goto: learn_about_cultists
+  id: ask_about_cultists
+  text: Tell me about these cultists.
+- goto: port_royale_street
+  id: leave_tavern
+  text: I'll get your pearl. Stand by.
+rewards:
+  gold: 50
+state_changes:
+  has_map: true
+  knows_temple: true
+text: 'The contact leans closer, voice barely above a whisper.
+
+
+  "The Blood Pearl is on the island of Skull Reef, in a
+
+  cavern guarded by cultists. They worship the damn thing.
+
+  You''ll need a ship and a crew - or incredible luck."
+
+
+  They push a heavy coin purse across the table.
+
+  "Fifty gold now. Five hundred when you bring me the pearl.
+
+  The Temple of the Tidecaller knows more - if you can get
+
+  them to talk."
+
+
+  You pocket the gold.
+
+  '
+title: The Plan

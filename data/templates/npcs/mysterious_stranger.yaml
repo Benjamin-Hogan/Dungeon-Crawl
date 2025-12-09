@@ -1,0 +1,101 @@
+# Mysterious Stranger - NPC Archetype Template
+
+archetype: mysterious_stranger
+
+# Name generation (often uses aliases)
+name_format: "{title} {alias}"
+name_pools:
+  title:
+    - The
+    - ""
+    - ""
+  alias:
+    - Hooded Figure
+    - Cloaked Stranger
+    - Shadowy Man
+    - Veiled Woman
+    - Unknown Contact
+    - Informant
+
+# Appearance
+appearance:
+  age:
+    min: 25
+    max: 60
+  build:
+    - concealed
+    - slim
+    - average
+    - imposing
+  distinctive_feature:
+    - face hidden by hood
+    - speaks in whispers
+    - wears dark cloak
+    - nervous glances
+    - avoids eye contact
+    - mysterious aura
+
+# Personality
+personality_traits:
+  primary:
+    - nervous
+    - confident
+    - desperate
+    - cunning
+  secondary:
+    - secretive
+    - paranoid
+    - urgent
+    - cryptic
+  quirks:
+    - speaks in riddles
+    - checks for followers
+    - uses coded language
+    - pays in advance
+    - never gives real name
+
+# Current goal
+current_goal:
+  - type: hire_crew
+    urgency: high
+    secretive: true
+    offers:
+      gold:
+        min: 200
+        max: 800
+
+  - type: sell_information
+    urgency: medium
+    price:
+      gold:
+        min: 50
+        max: 300
+
+  - type: warn_danger
+    urgency: high
+    free: true
+
+  - type: recruit_quest
+    urgency: medium
+    dangerous: true
+    reward:
+      gold:
+        min: 500
+        max: 2000
+
+# Dialogue
+dialogue_style:
+  greeting:
+    nervous: "*glances around* I need to speak with you. Quietly."
+    confident: "I've been watching you. You're exactly who I need."
+    desperate: "*grabs your arm* Please, you have to help me!"
+    cunning: "Interested in a lucrative opportunity?"
+
+  quest_offer:
+    template: "I need someone who can {task}. Are you interested?"
+
+# Trust/secrecy
+relationships:
+  trust_level: low
+  reveals_identity: false
+  gives_details: partial

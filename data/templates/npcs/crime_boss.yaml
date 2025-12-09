@@ -1,0 +1,20 @@
+archetype: crime_boss
+
+name_format: "{nickname}"
+name_pools:
+  nickname: [The Shadow, The Fox, Black Jack, Red Mary, The Viper, Iron Tom]
+
+appearance:
+  age: {min: 35, max: 65}
+  build: [imposing, lean, muscular, scarred]
+  distinctive_feature: [cold_eyes, scars, expensive_clothes, armed_guards]
+
+personality_traits:
+  primary: [ruthless, cunning, charismatic, dangerous]
+  secondary: [powerful, feared, connected]
+
+current_goal:
+  - type: control_underworld
+    has_power: absolute
+    dangerous: extremely
+    commands_respect: through_fear

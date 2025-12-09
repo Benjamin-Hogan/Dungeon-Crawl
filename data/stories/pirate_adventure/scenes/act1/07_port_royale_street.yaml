@@ -1,0 +1,26 @@
+id: port_royale_street
+options:
+- goto: the_docks
+  id: go_to_docks
+  text: Head to the docks
+- goto: temple_entrance
+  id: visit_temple
+  requirements:
+    flag: knows_temple
+  text: Visit the Temple of the Tidecaller
+- goto: port_marketplace
+  id: marketplace
+  text: Browse the marketplace
+text: 'You step out into the humid evening air.
+
+  Port Royale sprawls before you - a den of pirates,
+
+  merchants, and worse.
+
+
+  To your left, the docks. To your right, the Temple district.
+
+  Ahead, the marketplace still bustles with activity.
+
+  '
+title: The Streets of Port Royale

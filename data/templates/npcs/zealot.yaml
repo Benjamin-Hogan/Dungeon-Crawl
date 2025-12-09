@@ -1,0 +1,19 @@
+archetype: zealot
+
+name_format: "Prophet {name}"
+name_pools:
+  name: [Ezekiel, Isaiah, Jeremiah, Daniel, Solomon]
+
+appearance:
+  age: {min: 30, max: 70}
+  build: [thin, wild, intense]
+  distinctive_feature: [wild_eyes, ragged_clothes, fervent_gestures, loud_voice]
+
+personality_traits:
+  primary: [fanatical, intense, frightening, passionate]
+  secondary: [preaching, warning, prophesying]
+
+current_goal:
+  - type: preaching_doom
+    message: [end_times, divine_wrath, repentance, judgment]
+    disturbing: true

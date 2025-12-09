@@ -1,0 +1,85 @@
+# Naval Fort - Procedural Location Template
+# Military installation with soldiers, cannons, and strict discipline
+
+template_type: location
+id: naval_fort
+
+scene_structure:
+  type: military_base
+  setting: colonial_defense
+  atmosphere:
+    - disciplined
+    - tense
+    - busy
+    - alert
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+  alert_level:
+    - normal
+    - heightened
+    - war_footing
+
+npcs:
+  crowd:
+    count:
+      min: 20
+      max: 60
+    types:
+      - soldier
+      - officer
+      - guard
+      - drill_sergeant
+
+  special_encounters:
+    - archetype: commanding_officer
+      trigger: conditional
+      personality: military
+      has_authority: absolute
+
+random_events:
+  - event_type: drill_exercise
+    chance: 35%
+    description: Soldiers are conducting drills
+    noise_level: high
+
+  - event_type: security_challenge
+    chance: 30%
+    description: Guards challenge your presence
+    skill_check:
+      type: deception
+      dc: 16
+
+points_of_interest:
+  - type: barracks
+    description: Soldier quarters
+    access: restricted
+
+  - type: armory
+    description: Weapons storage
+    heavily_guarded: true
+
+  - type: walls
+    description: Fort walls with cannons
+    defensive_position: true
+
+atmosphere_details:
+  sounds:
+    - marching
+    - shouted_orders
+    - cannon_fire_practice
+
+  smells:
+    - gunpowder
+    - leather
+    - sweat
+
+sub_scenes:
+  - trigger: enlist
+    generates: recruitment_scene
+    commitment: long_term
+
+  - trigger: infiltrate
+    generates: stealth_mission
+    danger: extreme

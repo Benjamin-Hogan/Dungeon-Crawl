@@ -1,0 +1,24 @@
+# Beggar - Destitute person asking for coin
+# Random encounter NPC
+
+archetype: beggar
+
+name_format: "{nickname}"
+name_pools:
+  nickname: [Old Tom, Blind Mary, One-Leg Pete, The Wretch, Poor Jack, Sad Sally, ""]
+
+appearance:
+  age: {min: 30, max: 75}
+  build: [thin, emaciated, hunched, frail]
+  distinctive_feature: [ragged_clothes, missing_limb, bowl_for_coins, pitiful_eyes, leprosy_marks]
+
+personality_traits:
+  primary: [desperate, pleading, humble, bitter]
+  secondary: [down_on_luck, former_sailor, war_veteran, diseased]
+
+current_goal:
+  - type: survive
+    needs: food_and_coin
+    methods: begging
+    grateful_for: any_kindness
+    curses: those_who_refuse

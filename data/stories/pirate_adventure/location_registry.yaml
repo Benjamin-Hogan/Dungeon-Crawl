@@ -1,0 +1,132 @@
+# Location Registry for Pirate Adventure
+# Defines valid location types for this Caribbean colonial setting
+
+story_id: pirate_adventure
+setting: caribbean_colonial_era
+
+# Valid location types for this setting
+# These correspond to templates in data/templates/locations/
+valid_location_types:
+  - coastal_market
+  - pirate_tavern
+  - temple
+  - residential_district
+  - dockside
+  - governors_mansion
+  - naval_fort
+  - shipyard
+  - smugglers_den
+  - beach
+  - jungle_path
+  - abandoned_ruins
+
+# Aliases for location matching (player input → template ID)
+location_aliases:
+  # Market variants
+  market: coastal_market
+  marketplace: coastal_market
+  bazaar: coastal_market
+  vendors: coastal_market
+  stalls: coastal_market
+
+  # Tavern variants
+  tavern: pirate_tavern
+  bar: pirate_tavern
+  inn: pirate_tavern
+  pub: pirate_tavern
+  alehouse: pirate_tavern
+
+  # Church/Temple variants
+  church: temple
+  temple: temple
+  shrine: temple
+  cathedral: temple
+  chapel: temple
+
+  # Residential variants
+  home: residential_district
+  house: residential_district
+  homes: residential_district
+  houses: residential_district
+  neighborhood: residential_district
+  district: residential_district
+
+  # Docks variants
+  docks: dockside
+  dock: dockside
+  harbor: dockside
+  port: dockside
+  wharf: dockside
+  waterfront: dockside
+
+  # Government/Official buildings
+  mansion: governors_mansion
+  governor: governors_mansion
+  palace: governors_mansion
+
+  # Military
+  fort: naval_fort
+  fortress: naval_fort
+  garrison: naval_fort
+  barracks: naval_fort
+
+  # Shipyard variants
+  shipyard: shipyard
+  boatyard: shipyard
+  dockyard: shipyard
+
+  # Smugglers den variants
+  hideout: smugglers_den
+  den: smugglers_den
+  lair: smugglers_den
+  underground: smugglers_den
+
+  # Beach variants
+  beach: beach
+  shore: beach
+  coast: beach
+  sand: beach
+
+  # Jungle variants
+  jungle: jungle_path
+  forest: jungle_path
+  path: jungle_path
+  wilderness: jungle_path
+
+  # Ruins variants
+  ruins: abandoned_ruins
+  ruin: abandoned_ruins
+  ancient: abandoned_ruins
+  temple_ruins: abandoned_ruins
+
+# Generic fallback for unrecognized locations
+fallback_template: generic_building
+
+# Contextual rejections (things that don't fit this setting)
+# If player input contains these, reject with helpful message
+reject_patterns:
+  - spaceship
+  - spacecraft
+  - rocket
+  - alien
+  - robot
+  - android
+  - computer
+  - laptop
+  - phone
+  - car
+  - automobile
+  - train
+  - plane
+  - airplane
+  - helicopter
+  - modern
+  - futuristic
+  - cyber
+  - digital
+  - mall
+  - shopping_center
+  - skyscraper
+  - apartment
+  - subway
+  - metro

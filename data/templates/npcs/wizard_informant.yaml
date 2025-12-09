@@ -1,0 +1,24 @@
+# Wizard Informant - Terrified messenger warning about dark wizard
+# Quest NPC for "Stop the Dark Wizard" critical quest
+
+archetype: wizard_informant
+
+name_format: "{title} {first_name}"
+name_pools:
+  title: [Brother, Sister, Apprentice, Adept, ""]
+  first_name: [Aldric, Morgana, Theron, Celeste, Merrick, Lydia]
+
+appearance:
+  age: {min: 20, max: 50}
+  build: [thin, frail, gaunt]
+  distinctive_feature: [wild_eyes, trembling_hands, singed_robes, exhausted_expression]
+
+personality_traits:
+  primary: [terrified, desperate, urgent, haunted]
+  secondary: [knowledgeable, warning_others, sleep_deprived]
+
+current_goal:
+  - type: warn_everyone
+    urgency: critical
+    seeks: hero_to_stop_wizard
+    time_remaining: very_little

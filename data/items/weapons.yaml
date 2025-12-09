@@ -1,0 +1,133 @@
+# Weapons
+# Defines weapons with damage, properties, and values
+
+weapons:
+  # Melee Weapons - Fantasy
+  dagger:
+    name: "Dagger"
+    description: "A small, easily concealed blade"
+    damage: "1d4"
+    properties: ["finesse", "light", "thrown"]
+    value: 2
+
+  longsword:
+    name: "Longsword"
+    description: "A versatile blade favored by knights"
+    damage: "1d8"
+    properties: ["versatile"]
+    value: 15
+
+  rapier:
+    name: "Rapier"
+    description: "An elegant dueling sword"
+    damage: "1d8"
+    properties: ["finesse"]
+    value: 25
+
+  cutlass:
+    name: "Cutlass"
+    description: "A curved pirate's blade"
+    damage: "1d8"
+    properties: ["finesse", "versatile"]
+    value: 20
+
+  mace:
+    name: "Mace"
+    description: "A heavy bludgeoning weapon"
+    damage: "1d6"
+    properties: ["versatile"]
+    value: 5
+
+  staff:
+    name: "Staff"
+    description: "A wooden walking stick, useful in combat"
+    damage: "1d6"
+    properties: ["versatile"]
+    value: 2
+
+  hunting_knife:
+    name: "Hunting Knife"
+    description: "A practical wilderness blade"
+    damage: "1d6"
+    properties: ["finesse", "light"]
+    value: 10
+
+  # Ranged Weapons - Fantasy
+  longbow:
+    name: "Longbow"
+    description: "A powerful ranged weapon"
+    damage: "1d8"
+    properties: ["ammunition", "two-handed"]
+    range: "150/600"
+    value: 50
+
+  crossbow:
+    name: "Crossbow"
+    description: "Mechanical ranged weapon"
+    damage: "1d10"
+    properties: ["ammunition", "loading", "two-handed"]
+    range: "100/400"
+    value: 75
+
+  # Modern/Sci-Fi Weapons
+  pistol:
+    name: "Pistol"
+    description: "Semi-automatic handgun"
+    damage: "2d6"
+    properties: ["ammunition", "light"]
+    range: "50/150"
+    value: 150
+
+  revolver:
+    name: "Revolver"
+    description: "Six-shot wheel gun"
+    damage: "2d8"
+    properties: ["ammunition"]
+    range: "40/120"
+    value: 200
+
+  assault_rifle:
+    name: "Assault Rifle"
+    description: "Automatic military weapon"
+    damage: "2d8"
+    properties: ["ammunition", "two-handed", "burst"]
+    range: "80/240"
+    value: 500
+
+  shotgun:
+    name: "Shotgun"
+    description: "Devastating close-range firearm"
+    damage: "3d6"
+    properties: ["ammunition", "two-handed", "close-range"]
+    range: "30/60"
+    value: 300
+
+  # Cyberpunk Weapons
+  mono_blade:
+    name: "Mono-Blade"
+    description: "Monomolecular edge cuts through anything"
+    damage: "2d6"
+    properties: ["finesse", "light", "armor-piercing"]
+    value: 1000
+
+  plasma_cutter:
+    name: "Plasma Cutter"
+    description: "Industrial tool, deadly weapon"
+    damage: "2d10"
+    properties: ["energy", "two-handed"]
+    value: 750
+
+  neural_whip:
+    name: "Neural Whip"
+    description: "Sends electric shocks through nervous system"
+    damage: "1d8"
+    properties: ["finesse", "stun"]
+    value: 600
+
+  # Unarmed
+  unarmed:
+    name: "Unarmed Strike"
+    description: "Your fists"
+    damage: "1d4"
+    properties: []
+    value: 0

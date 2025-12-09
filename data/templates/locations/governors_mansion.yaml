@@ -1,0 +1,100 @@
+# Governor's Mansion - Procedural Location Template
+# Seat of colonial power with guards, nobles, and intrigue
+
+template_type: location
+id: governors_mansion
+
+scene_structure:
+  type: government_building
+  setting: colonial_administration
+  atmosphere:
+    - formal
+    - tense
+    - luxurious
+    - corrupt
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+  security_level:
+    - high
+    - moderate
+    - lax
+
+npcs:
+  crowd:
+    count:
+      min: 10
+      max: 30
+    types:
+      - guard
+      - servant
+      - noble
+      - official
+      - petitioner
+
+  special_encounters:
+    - archetype: governor
+      trigger: conditional
+      personality:
+        - authoritative
+        - corrupt
+        - benevolent
+      has_power: absolute
+
+    - archetype: corrupt_official
+      trigger: random
+      takes_bribes: true
+
+random_events:
+  - event_type: official_business
+    chance: 30%
+    description: Important government business is underway
+    access_restricted: true
+
+  - event_type: social_gathering
+    chance: 20%
+    description: A formal reception is being held
+    dress_code: formal
+    networking_opportunity: true
+
+  - event_type: security_sweep
+    chance: 25%
+    description: Guards are conducting a security check
+    skill_check:
+      type: deception
+      dc: 15
+
+points_of_interest:
+  - type: entrance_hall
+    description: Grand entrance with guards
+    security: tight
+
+  - type: offices
+    description: Administrative offices
+    contains: documents
+
+  - type: vault
+    description: Secure vault
+    requires: special_access
+    contains: valuables
+
+atmosphere_details:
+  sounds:
+    - formal_conversation
+    - footsteps_on_marble
+    - guards_marching
+
+  smells:
+    - perfume
+    - polished_wood
+    - flowers
+
+sub_scenes:
+  - trigger: audience_with_governor
+    generates: political_meeting
+    requires: appointment
+
+  - trigger: bribe_official
+    generates: corruption_scene
+    risk: high

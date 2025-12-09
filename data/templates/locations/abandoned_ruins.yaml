@@ -1,0 +1,92 @@
+# Abandoned Ruins - Procedural Location Template
+# Ancient structures with mysteries and danger
+
+template_type: location
+id: abandoned_ruins
+
+scene_structure:
+  type: ancient_site
+  setting: historical_ruins
+  atmosphere:
+    - mysterious
+    - dangerous
+    - eerie
+    - ancient
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+    - night
+  condition:
+    - crumbling
+    - overgrown
+    - partially_intact
+
+npcs:
+  crowd:
+    count:
+      min: 0
+      max: 5
+    types:
+      - treasure_hunter
+      - archaeologist
+      - squatter
+      - cultist
+
+random_events:
+  - event_type: trap_triggered
+    chance: 30%
+    description: An ancient trap activates
+    danger: high
+    skill_check:
+      type: acrobatics
+      dc: 14
+
+  - event_type: mysterious_writing
+    chance: 25%
+    description: Ancient inscriptions are found
+    may_contain: clues
+    skill_check:
+      type: investigation
+      dc: 15
+
+  - event_type: guardian_creature
+    chance: 20%
+    description: A creature guards the ruins
+    triggers_combat: true
+
+points_of_interest:
+  - type: altar
+    description: Ancient ceremonial altar
+    may_contain: offerings
+
+  - type: treasure_chamber
+    description: Hidden vault
+    trapped: likely
+    contains: valuables
+
+  - type: underground_passage
+    description: Tunnel system
+    unexplored: true
+
+atmosphere_details:
+  sounds:
+    - wind_howling
+    - stones_falling
+    - echoes
+
+  smells:
+    - dust
+    - decay
+    - ancient_stone
+
+sub_scenes:
+  - trigger: search_for_treasure
+    generates: treasure_hunt
+    danger: high
+
+  - trigger: decipher_inscriptions
+    generates: puzzle_solving
+    skill_check:
+      type: investigation
+      dc: 16

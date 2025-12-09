@@ -1,0 +1,320 @@
+# The Curse of the Blood Pearl
+# A swashbuckling pirate adventure
+
+story:
+  id: "pirate_adventure_01"
+  title: "The Curse of the Blood Pearl"
+  genre: "fantasy_swashbuckling"
+  estimated_length: "45-60 minutes"
+
+  # Character requirements
+  trigger_conditions:
+    required_tags:
+      - "pirate"
+      - "swashbuckler"
+      - "sailor"
+    stat_minimums:
+      dexterity: 10
+      charisma: 8
+
+  # Story scenes
+  scenes:
+    # === ACT 1: THE HOOK ===
+
+    - id: "opening_tavern"
+      title: "The Rusty Anchor"
+
+      text: |
+        The salty air of Port Royale fills your lungs as you push through
+        the doors of the Rusty Anchor. The tavern reeks of rum and
+        desperation. Hardened sailors eye you suspiciously as you enter.
+
+        A hooded figure sits alone in the far corner, nursing a drink.
+        The bartender polishes a glass, watching everyone carefully.
+
+      multiverse_checks:
+        - condition: "pirate_king_dead"
+          reference_text: |
+            You notice wanted posters on the wall - but the Pirate King's
+            face has been crossed out. His reign ended in another life,
+            another world.
+
+      options:
+        - id: "approach_figure"
+          text: "Approach the hooded figure"
+          goto: "meet_mysterious_contact"
+
+        - id: "talk_bartender"
+          text: "Talk to the bartender"
+          goto: "bartender_conversation"
+          skill_check:
+            skills: ["persuasion", "intimidation"]
+            dc: 12
+            on_success: "bartender_helpful"
+            on_failure: "bartender_dismissive"
+
+        - id: "examine_room"
+          text: "Look around carefully"
+          goto: "room_examination"
+          skill_check:
+            skills: ["perception", "investigation"]
+            dc: 15
+            on_success: "notice_trap"
+            on_failure: "miss_details"
+
+        - id: "order_drink"
+          text: "Order a drink and wait"
+          cost:
+            gold: 5
+          goto: "wait_for_contact"
+
+      natural_language:
+        keywords:
+          talk: ["talk", "speak", "ask", "chat", "conversation"]
+          examine: ["look", "search", "examine", "inspect", "investigate"]
+          approach: ["approach", "walk", "go to", "meet"]
+          intimidate: ["intimidate", "threaten", "menace", "scare"]
+
+        mappings:
+          - keywords: ["talk", "bartender"]
+            maps_to: "talk_bartender"
+
+          - keywords: ["approach", "figure", "hooded"]
+            maps_to: "approach_figure"
+
+          - keywords: ["look", "around", "room"]
+            maps_to: "examine_room"
+
+    - id: "meet_mysterious_contact"
+      title: "A Dangerous Proposition"
+
+      text: |
+        You slide into the seat across from the hooded figure.
+        They lower their hood to reveal a scarred face and one
+        milky-white eye.
+
+        "You're {character.name}," they rasp. It's not a question.
+        "I have a job. Dangerous. Profitable. The Blood Pearl."
+
+        They slide a worn map across the table.
+        "This pearl is cursed - worth a fortune to the right buyer.
+        But it's guarded. Are you in?"
+
+      options:
+        - id: "accept_job"
+          text: "I'm listening. Tell me more."
+          goto: "job_details"
+          state_changes:
+            quest_accepted: true
+
+        - id: "demand_more_gold"
+          text: "I don't work cheap. Double your offer."
+          skill_check:
+            skills: ["intimidation", "persuasion"]
+            dc: 14
+            on_success: "negotiate_success"
+            on_failure: "negotiate_failure"
+
+        - id: "refuse_job"
+          text: "I'm not interested in cursed trinkets."
+          goto: "tavern_fight"
+
+    - id: "job_details"
+      title: "The Plan"
+
+      text: |
+        The contact leans closer, voice barely above a whisper.
+
+        "The Blood Pearl is on the island of Skull Reef, in a
+        cavern guarded by cultists. They worship the damn thing.
+        You'll need a ship and a crew - or incredible luck."
+
+        They push a heavy coin purse across the table.
+        "Fifty gold now. Five hundred when you bring me the pearl.
+        The Temple of the Tidecaller knows more - if you can get
+        them to talk."
+
+        You pocket the gold.
+
+      state_changes:
+        has_map: true
+        knows_temple: true
+
+      rewards:
+        gold: 50
+
+      options:
+        - id: "ask_about_curse"
+          text: "What exactly is this curse?"
+          goto: "learn_about_curse"
+
+        - id: "ask_about_cultists"
+          text: "Tell me about these cultists."
+          goto: "learn_about_cultists"
+
+        - id: "leave_tavern"
+          text: "I'll get your pearl. Stand by."
+          goto: "port_royale_street"
+
+    - id: "bartender_helpful"
+      title: "A Friendly Bartender"
+
+      text: |
+        The bartender leans in, speaking quietly.
+
+        "Looking for work? The hooded one in the corner has been
+        waiting for someone like you. Word of warning though -
+        last person who took their job never came back."
+
+        He slides you a drink on the house.
+
+      options:
+        - id: "approach_figure_after"
+          text: "Thanks for the tip. I'll talk to them."
+          goto: "meet_mysterious_contact"
+
+        - id: "ask_more"
+          text: "What do you know about the job?"
+          goto: "bartender_info"
+
+    - id: "tavern_fight"
+      title: "Bar Brawl!"
+
+      text: |
+        The figure's eyes narrow dangerously.
+        "Wrong answer, {character.name}."
+
+        They signal to three thugs across the room.
+        Chairs scrape. Fists clench.
+
+        Roll initiative!
+
+      combat:
+        enemies:
+          - name: "Tavern Thug"
+            count: 3
+            hp: 15
+            ac: 12
+            attack_bonus: 3
+            damage: "1d6+1"
+            weapon: "Club"
+
+        on_victory: "fight_victory"
+        on_defeat: "character_death"
+
+        victory_rewards:
+          gold: 30
+          item: "mysterious_letter"
+
+    - id: "fight_victory"
+      title: "Victory"
+
+      text: |
+        The thugs lie groaning on the tavern floor.
+        The hooded figure has fled, but they dropped something -
+        a sealed letter.
+
+        You pick it up. The seal bears a strange symbol:
+        a pearl dripping blood.
+
+      rewards:
+        item: "mysterious_letter"
+
+      options:
+        - id: "read_letter"
+          text: "Read the letter"
+          goto: "read_mysterious_letter"
+
+        - id: "leave_after_fight"
+          text: "Leave before the guards arrive"
+          goto: "port_royale_street"
+
+    - id: "port_royale_street"
+      title: "The Streets of Port Royale"
+
+      text: |
+        You step out into the humid evening air.
+        Port Royale sprawls before you - a den of pirates,
+        merchants, and worse.
+
+        To your left, the docks. To your right, the Temple district.
+        Ahead, the marketplace still bustles with activity.
+
+      options:
+        - id: "go_to_docks"
+          text: "Head to the docks"
+          goto: "the_docks"
+
+        - id: "visit_temple"
+          text: "Visit the Temple of the Tidecaller"
+          goto: "temple_entrance"
+          requirements:
+            flag: "knows_temple"
+
+        - id: "marketplace"
+          text: "Browse the marketplace"
+          goto: "port_marketplace"
+
+    - id: "the_docks"
+      title: "The Docks"
+
+      text: |
+        The docks are alive with activity. Ships bob in the harbor,
+        sailors load cargo, and gulls cry overhead.
+
+        You need a ship to reach Skull Reef - or at least passage
+        on one.
+
+        A weather-beaten captain stands near a sleek sloop,
+        barking orders at their crew.
+
+      options:
+        - id: "approach_captain"
+          text: "Approach the captain"
+          goto: "meet_captain"
+
+        - id: "look_for_other_ships"
+          text: "Look for other vessels"
+          skill_check:
+            skills: ["perception", "investigation"]
+            dc: 13
+            on_success: "find_alternative_ship"
+            on_failure: "no_other_ships"
+
+        - id: "return_to_street"
+          text: "Return to the main street"
+          goto: "port_royale_street"
+
+    # === END OF STARTER CONTENT ===
+    # Additional scenes would continue the adventure...
+
+    - id: "character_death"
+      title: "Defeat"
+
+      text: |
+        The world goes dark as you fall unconscious.
+
+        When you wake, you're in a cell. The guards found you
+        and arrested you for brawling.
+
+        Your adventure ends here... for now.
+
+      story_complete: true
+      outcome: "failure"
+
+  # Multiverse impact tracking
+  multiverse_impacts:
+    - event: "defeated_pirate_king"
+      description: "The Pirate King fell to {character.name}"
+      ripple_type: "major"
+
+    - event: "destroyed_blood_pearl"
+      description: "The cursed Blood Pearl was destroyed"
+      ripple_type: "world_change"
+      affects:
+        - "pirate_power_structure"
+        - "curse_lifted"
+
+    - event: "became_pirate_legend"
+      description: "{character.name} became a legend of the seas"
+      ripple_type: "character_legacy"

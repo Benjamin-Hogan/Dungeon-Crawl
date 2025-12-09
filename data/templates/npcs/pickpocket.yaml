@@ -1,0 +1,77 @@
+# Pickpocket - NPC Archetype Template
+
+archetype: pickpocket
+
+# Name generation
+name_format: "{first_name} {nickname}"
+name_pools:
+  first_name:
+    - Jack
+    - Sara
+    - Tom
+    - Lily
+    - Ben
+    - Annie
+  nickname:
+    - the Quick
+    - Fingers
+    - the Shadow
+    - the Sly
+    - Lightfingers
+    - ""
+
+# Appearance
+appearance:
+  age:
+    min: 15
+    max: 35
+  build:
+    - slim
+    - small
+    - agile
+    - wiry
+  distinctive_feature:
+    - quick hands
+    - shifty eyes
+    - nervous demeanor
+    - innocentlooking
+    - ragged clothes
+
+# Personality
+personality_traits:
+  primary:
+    - sneaky
+    - desperate
+    - cunning
+    - opportunistic
+  secondary:
+    - nervous
+    - cocky
+    - streetwise
+    - apologetic
+  quirks:
+    - constantly looks over shoulder
+    - apologizes when caught
+    - blends into crowds
+    - targets wealthy marks
+
+# Goal
+current_goal:
+  - type: steal_for_survival
+    urgency: high
+    target: random_item
+
+# Dialogue
+dialogue_style:
+  greeting:
+    sneaky: "*bumps into you* Sorry!"
+  caught:
+    desperate: "Please, I have a family to feed!"
+    apologetic: "I'm so sorry! Here, take it back!"
+
+# Stolen item (if successful)
+stolen_item:
+  chance: 70%  # 70% success if player doesn't notice
+  targets:
+    - gold  # Steals 10-50 gold
+    - random_item  # Steals random inventory item

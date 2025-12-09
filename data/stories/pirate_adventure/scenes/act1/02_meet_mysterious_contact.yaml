@@ -1,0 +1,39 @@
+id: meet_mysterious_contact
+options:
+- goto: job_details
+  id: accept_job
+  state_changes:
+    quest_accepted: true
+  text: I'm listening. Tell me more.
+- id: demand_more_gold
+  skill_check:
+    dc: 14
+    on_failure: negotiate_failure
+    on_success: negotiate_success
+    skills:
+    - intimidation
+    - persuasion
+  text: I don't work cheap. Double your offer.
+- goto: tavern_fight
+  id: refuse_job
+  text: I'm not interested in cursed trinkets.
+text: 'You slide into the seat across from the hooded figure.
+
+  They lower their hood to reveal a scarred face and one
+
+  milky-white eye.
+
+
+  "You''re {character.name}," they rasp. It''s not a question.
+
+  "I have a job. Dangerous. Profitable. The Blood Pearl."
+
+
+  They slide a worn map across the table.
+
+  "This pearl is cursed - worth a fortune to the right buyer.
+
+  But it''s guarded. Are you in?"
+
+  '
+title: A Dangerous Proposition

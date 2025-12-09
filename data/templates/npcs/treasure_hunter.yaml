@@ -1,0 +1,20 @@
+archetype: treasure_hunter
+
+name_format: "{first_name} {surname}"
+name_pools:
+  first_name: [Drake, Hawkins, Morgan, Kidd, Flint]
+  surname: [the Bold, the Seeker, the Wise, the Mad]
+
+appearance:
+  age: {min: 25, max: 60}
+  build: [lean, muscular, wiry]
+  distinctive_feature: [weathered_map, digging_tools, obsessed_look, treasure_map]
+
+personality_traits:
+  primary: [obsessed, secretive, determined, paranoid]
+  secondary: [knowledgeable, experienced, greedy]
+
+current_goal:
+  - type: searching_for_treasure
+    has_map: maybe
+    willing_to_share: unlikely

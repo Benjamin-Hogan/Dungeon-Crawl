@@ -1,0 +1,247 @@
+# Character Classes
+# Defines playable classes with skills, equipment, and features
+
+classes:
+  fighter:
+    name: "Fighter"
+    description: "Master of martial combat and weapons"
+    primary_stats: ["strength", "constitution"]
+    starting_hp: 10
+    hp_per_level: "1d10"
+
+    skill_proficiencies:
+      - "athletics"
+      - "intimidation"
+      - "perception"
+      - "survival"
+
+    starting_equipment:
+      - "longsword"
+      - "chain_mail"
+      - "shield"
+
+    class_features:
+      - name: "Second Wind"
+        description: "Can recover HP once per rest"
+      - name: "Fighting Style"
+        description: "Bonus to attack or defense"
+
+  rogue:
+    name: "Rogue"
+    description: "Expert in stealth, deception, and precision strikes"
+    primary_stats: ["dexterity", "charisma"]
+    starting_hp: 8
+    hp_per_level: "1d8"
+
+    skill_proficiencies:
+      - "stealth"
+      - "sleight_of_hand"
+      - "deception"
+      - "acrobatics"
+      - "perception"
+
+    starting_equipment:
+      - "dagger"
+      - "leather_armor"
+      - "thieves_tools"
+
+    class_features:
+      - name: "Sneak Attack"
+        description: "Deal extra damage when you have advantage"
+      - name: "Cunning Action"
+        description: "Can hide or disengage as bonus action"
+
+  swashbuckler:
+    name: "Swashbuckler"
+    description: "Daring duelist and charming rogue"
+    primary_stats: ["dexterity", "charisma"]
+    starting_hp: 8
+    hp_per_level: "1d8"
+
+    skill_proficiencies:
+      - "acrobatics"
+      - "athletics"
+      - "intimidation"
+      - "persuasion"
+      - "sleight_of_hand"
+
+    starting_equipment:
+      - "rapier"
+      - "leather_armor"
+      - "rope"
+
+    class_features:
+      - name: "Fancy Footwork"
+        description: "Can disengage as bonus action after attacking"
+      - name: "Rakish Audacity"
+        description: "Add CHA modifier to initiative"
+
+  wizard:
+    name: "Wizard"
+    description: "Scholar of arcane magic and spellcasting"
+    primary_stats: ["intelligence", "wisdom"]
+    starting_hp: 6
+    hp_per_level: "1d6"
+
+    skill_proficiencies:
+      - "arcana"
+      - "investigation"
+      - "history"
+      - "insight"
+
+    starting_equipment:
+      - "staff"
+      - "robes"
+      - "spellbook"
+
+    class_features:
+      - name: "Spellcasting"
+        description: "Can cast arcane spells"
+      - name: "Arcane Recovery"
+        description: "Recover spell slots on short rest"
+
+  netrunner:
+    name: "Netrunner"
+    description: "Elite hacker in the digital realm"
+    primary_stats: ["intelligence", "dexterity"]
+    starting_hp: 6
+    hp_per_level: "1d6"
+
+    skill_proficiencies:
+      - "hacking"
+      - "technology"
+      - "stealth"
+      - "investigation"
+
+    starting_equipment:
+      - "cyberdeck"
+      - "light_armor"
+      - "neural_interface"
+
+    class_features:
+      - name: "Jack In"
+        description: "Can access networked systems"
+      - name: "ICE Breaker"
+        description: "Advantage on hacking checks"
+
+  ranger:
+    name: "Ranger"
+    description: "Wilderness expert and tracker"
+    primary_stats: ["dexterity", "wisdom"]
+    starting_hp: 10
+    hp_per_level: "1d10"
+
+    skill_proficiencies:
+      - "survival"
+      - "perception"
+      - "athletics"
+      - "stealth"
+      - "nature"
+
+    starting_equipment:
+      - "longbow"
+      - "hunting_knife"
+      - "leather_armor"
+
+    class_features:
+      - name: "Favored Enemy"
+        description: "Bonus against certain creature types"
+      - name: "Natural Explorer"
+        description: "Advantage in wilderness environments"
+
+  cleric:
+    name: "Cleric"
+    description: "Divine spellcaster and healer"
+    primary_stats: ["wisdom", "charisma"]
+    starting_hp: 8
+    hp_per_level: "1d8"
+
+    skill_proficiencies:
+      - "medicine"
+      - "religion"
+      - "insight"
+      - "persuasion"
+
+    starting_equipment:
+      - "mace"
+      - "holy_symbol"
+      - "chain_mail"
+
+    class_features:
+      - name: "Divine Magic"
+        description: "Can cast healing and divine spells"
+      - name: "Channel Divinity"
+        description: "Invoke divine power for special effects"
+
+  gunslinger:
+    name: "Gunslinger"
+    description: "Expert marksman with firearms"
+    primary_stats: ["dexterity", "wisdom"]
+    starting_hp: 8
+    hp_per_level: "1d8"
+
+    skill_proficiencies:
+      - "perception"
+      - "intimidation"
+      - "athletics"
+      - "survival"
+
+    starting_equipment:
+      - "revolver"
+      - "leather_duster"
+      - "ammo_belt"
+
+    class_features:
+      - name: "Quick Draw"
+        description: "Advantage on initiative"
+      - name: "Deadeye"
+        description: "Can make precision shots"
+
+  mercenary:
+    name: "Mercenary"
+    description: "Professional soldier for hire"
+    primary_stats: ["strength", "dexterity"]
+    starting_hp: 10
+    hp_per_level: "1d10"
+
+    skill_proficiencies:
+      - "athletics"
+      - "intimidation"
+      - "perception"
+      - "technology"
+
+    starting_equipment:
+      - "assault_rifle"
+      - "combat_armor"
+      - "grenades"
+
+    class_features:
+      - name: "Combat Veteran"
+        description: "Bonus to attack rolls"
+      - name: "Tactical Mind"
+        description: "Can analyze combat situations"
+
+  detective:
+    name: "Detective"
+    description: "Investigator who solves mysteries"
+    primary_stats: ["intelligence", "wisdom"]
+    starting_hp: 6
+    hp_per_level: "1d6"
+
+    skill_proficiencies:
+      - "investigation"
+      - "insight"
+      - "perception"
+      - "persuasion"
+      - "deception"
+
+    starting_equipment:
+      - "pistol"
+      - "trench_coat"
+      - "magnifying_glass"
+
+    class_features:
+      - name: "Deductive Reasoning"
+        description: "Can piece together clues"
+      - name: "Street Smarts"
+        description: "Advantage in urban environments"

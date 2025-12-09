@@ -1,0 +1,228 @@
+# Dockside - Procedural Location Template
+# Bustling port with ships, cargo, and seafaring opportunities
+
+template_type: location
+id: dockside
+
+scene_structure:
+  type: port
+  setting: caribbean_docks
+  atmosphere:
+    - bustling
+    - quiet
+    - tense
+    - industrial
+    - dangerous
+  time_of_day:
+    - morning
+    - afternoon
+    - evening
+    - night
+  weather:
+    - sunny
+    - overcast
+    - rainy
+    - stormy
+  tide:
+    - high
+    - low
+
+npcs:
+  crowd:
+    count:
+      min: 15
+      max: 50
+    types:
+      - sailor
+      - dockworker
+      - fisherman
+      - merchant
+      - shipwright
+      - naval_officer
+      - customs_agent
+      - smuggler
+
+  special_encounters:
+    - archetype: ship_captain
+      trigger: always  # 80% chance
+      seeking: crew
+      has_ship: true
+
+    - archetype: harbormaster
+      trigger: always
+      personality: bureaucratic
+      controls_docking_permits: true
+
+    - archetype: smuggler
+      trigger: random  # 30% chance
+      secretive: true
+      has_contraband: true
+
+random_events:
+  - event_type: ship_arriving
+    chance: 40%
+    description: A ship is docking
+    ship_type:
+      - merchant_vessel
+      - naval_frigate
+      - pirate_ship
+      - fishing_boat
+    crew_disembarking: true
+
+  - event_type: cargo_loading
+    chance: 35%
+    description: Workers are loading cargo onto a ship
+    cargo_type:
+      - sugar
+      - rum
+      - spices
+      - weapons
+      - treasure
+    opportunity: steal_or_inspect
+
+  - event_type: naval_inspection
+    chance: 20%
+    description: Naval officers are inspecting ships
+    tension: high
+    skill_check:
+      type: deception
+      dc: 13
+      on_failure: detained_for_questioning
+
+  - event_type: press_gang
+    chance: 15%
+    description: Sailors are being forcibly recruited
+    danger: true
+    skill_check:
+      type: athletics
+      dc: 14
+      on_failure: pressed_into_service
+
+  - event_type: shipwreck_survivors
+    chance: 10%
+    description: Survivors from a shipwreck arrive
+    story_hook: true
+    information: valuable
+
+points_of_interest:
+  - type: pier
+    count: 3-6
+    description: Long wooden piers extending into the harbor
+    ships_docked: yes
+    can_board: some
+
+  - type: warehouse
+    count: 2-4
+    description: Large storage buildings for cargo
+    contains:
+      - trade_goods
+      - smuggled_items
+      - quest_items
+    guarded: sometimes
+
+  - type: shipyard
+    description: Area where ships are repaired and built
+    services:
+      - ship_repair
+      - ship_purchase
+      - upgrades
+
+  - type: customs_house
+    description: Official building for port administration
+    requires_papers: true
+    can_obtain:
+      - docking_permit
+      - trade_license
+      - passage_tickets
+
+  - type: fishmarket
+    description: Open-air market selling fresh catch
+    vendors: 3-8
+    sells: fish_and_seafood
+    prices: cheap
+
+vendors:
+  count:
+    min: 5
+    max: 12
+  types:
+    - type: ship_supplier
+      weight: 30
+      sells:
+        - rope
+        - canvas
+        - tools
+        - navigation_equipment
+
+    - type: fish_vendor
+      weight: 25
+      sells:
+        - fresh_fish
+        - dried_fish
+        - seafood
+
+    - type: cargo_trader
+      weight: 20
+      sells:
+        - trade_goods
+        - exotic_spices
+        - rum_barrels
+
+    - type: ship_broker
+      weight: 15
+      sells:
+        - ship_passage
+        - cargo_space
+        - crew_positions
+
+    - type: black_market
+      weight: 10
+      requires: connections
+      sells:
+        - contraband
+        - stolen_cargo
+        - illegal_goods
+
+atmosphere_details:
+  sounds:
+    - waves_lapping
+    - seagull_cries
+    - ship_bells
+    - creaking_wood
+    - shouting_workers
+    - cargo_thudding
+
+  smells:
+    - salt_air
+    - fish
+    - tar
+    - rope
+    - spices
+    - sweat
+
+sub_scenes:
+  - trigger: talk_to_captain
+    generates: captain_negotiation
+    topics:
+      - passage_to_destination
+      - crew_position
+      - cargo_job
+
+  - trigger: inspect_ship
+    generates: ship_examination
+    skill_check:
+      type: investigation
+      reveals: ship_condition
+
+  - trigger: search_for_work
+    generates: job_board
+    available:
+      - crew_positions
+      - cargo_loading
+      - ship_guard
+
+  - trigger: smuggling_deal
+    generates: illegal_transaction
+    requires: underworld_contact
+    risk: high
+    reward: high

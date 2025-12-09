@@ -1,0 +1,20 @@
+archetype: bartender
+
+name_format: "{first_name} {surname}"
+name_pools:
+  first_name: [Tom, Bill, Mary, Sarah, Jack, Anne, Henry, Kate]
+  surname: [Black, Brown, Smith, Jones, White, Green]
+
+appearance:
+  age: {min: 30, max: 60}
+  build: [stocky, sturdy, lean, muscular]
+  distinctive_feature: [weathered_face, friendly_smile, stern_look, scarred_hands]
+
+personality_traits:
+  primary: [gruff, friendly, suspicious, talkative, secretive]
+  secondary: [knowledgeable, gossipy, discrete, helpful, stern]
+
+current_goal:
+  - type: serve_customers
+    knows_rumors: true
+    willing_to_talk: true

@@ -1,0 +1,19 @@
+archetype: wounded_refugee
+
+name_format: "{first_name}"
+name_pools:
+  first_name: [Thomas, William, Margaret, Catherine, James, Anne]
+
+appearance:
+  age: {min: 15, max: 50}
+  build: [thin, weak, battered]
+  distinctive_feature: [bandaged, limping, bleeding, exhausted]
+
+personality_traits:
+  primary: [desperate, terrified, grateful, suspicious]
+  secondary: [fleeing, injured, traumatized]
+
+current_goal:
+  - type: seeking_sanctuary
+    pursued_by: [authorities, criminals, enemies]
+    urgency: high

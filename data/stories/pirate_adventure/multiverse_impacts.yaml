@@ -1,0 +1,13 @@
+impacts:
+- description: The Pirate King fell to {character.name}
+  event: defeated_pirate_king
+  ripple_type: major
+- affects:
+  - pirate_power_structure
+  - curse_lifted
+  description: The cursed Blood Pearl was destroyed
+  event: destroyed_blood_pearl
+  ripple_type: world_change
+- description: '{character.name} became a legend of the seas'
+  event: became_pirate_legend
+  ripple_type: character_legacy
